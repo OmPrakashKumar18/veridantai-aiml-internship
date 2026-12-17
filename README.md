@@ -239,3 +239,301 @@ This project was developed as part of my AI/ML Internship learning journey at Ve
 ## ⭐ Acknowledgement
 
 I would like to acknowledge Scikit-learn for providing the Iris dataset and the open-source Python community for developing the libraries that made this project possible.
+
+
+# 🚢 DAY 02 — Titanic Survival Prediction | Data Cleaning, EDA & Machine Learning
+
+### 📌 Project Overview
+
+As part of my AI/ML Internship at **Veridant AI Solution Private Limited**, I worked on the Titanic Survival Prediction project to gain practical experience in the complete Machine Learning workflow.
+
+The primary objective of this project was to analyze passenger information, handle missing data, discover meaningful patterns through Exploratory Data Analysis (EDA), and develop classification models to predict passenger survival.
+
+This project demonstrates practical implementation of data preprocessing, statistical analysis, data visualization, feature engineering, model training, and performance evaluation using Python and Scikit-learn.
+
+---
+
+## 🎯 Project Objectives
+
+- Understand and explore a real-world structured dataset.
+- Identify and handle missing values using appropriate statistical techniques.
+- Apply categorical feature encoding for machine learning.
+- Perform Exploratory Data Analysis to identify survival patterns.
+- Build and compare multiple classification algorithms.
+- Evaluate model performance using accuracy, cross-validation, and confusion matrix.
+
+---
+
+## 📊 Dataset Description
+
+| Attribute | Details |
+|---|---|
+| Dataset | Titanic Dataset |
+| Data Source | Seaborn Library |
+| Total Records | 891 Passengers |
+| Original Features | 15 Columns |
+| Target Variable | `survived` |
+| Problem Type | Binary Classification |
+
+**Target Variable:**
+- `0` → Passenger did not survive.
+- `1` → Passenger survived.
+
+The dataset contains passenger-related information, including age, gender, passenger class, ticket fare, family details, and embarkation location.
+
+---
+
+## 🧹 1. Data Cleaning & Preprocessing
+
+Data cleaning was performed to improve data quality and prepare the dataset for machine learning.
+
+### 🔍 Missing Value Analysis
+
+Initially, missing values were identified across all dataset columns using Pandas.
+
+The following preprocessing decisions were implemented:
+
+| Feature | Missing Values | Treatment | Reason |
+|---|---:|---|---|
+| Age | 177 | Median Imputation | Median is less sensitive to extreme values than the mean. |
+| Embarked | 2 | Mode Imputation | Mode represents the most frequently occurring category. |
+| Deck | 688 | Dropped | A very large proportion of values were missing, making reliable imputation difficult. |
+| Embark Town | 2 | Dropped | Redundant with the `embarked` feature, which already represents embarkation information. |
+
+**Result:** All missing values in the retained dataset were successfully handled.
+
+### ⚙️ Categorical Feature Encoding
+
+Machine learning algorithms require numerical input, so categorical features were converted into numerical representations.
+
+Techniques used:
+- One-Hot Encoding
+- `pandas.get_dummies()`
+- Scikit-learn `OneHotEncoder`
+
+Categorical features such as `sex` and `embarked` were encoded for model training.
+
+### 🛠️ Feature Preparation
+
+The selected input features included:
+- Passenger Class
+- Gender
+- Age
+- Number of Siblings/Spouses
+- Number of Parents/Children
+- Ticket Fare
+- Embarkation Port
+
+The target variable was `survived`.
+
+Data preprocessing was integrated into Scikit-learn Pipelines to ensure consistent transformations during training and cross-validation.
+
+---
+
+## 📈 2. Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was performed to understand the relationship between passenger characteristics and survival outcomes.
+
+Four visualizations were created using Matplotlib and Seaborn.
+
+### 📊 Visualization 1: Survival by Gender
+
+Analyzed survival distribution among male and female passengers.
+
+**Key Finding:**
+- Female survival rate: **74.20%**
+- Male survival rate: **18.89%**
+
+This indicates a substantial difference in survival rates between female and male passengers.
+
+### 📊 Visualization 2: Survival by Passenger Class
+
+Examined survival rates across First, Second, and Third passenger classes.
+
+**Key Findings:**
+- First Class: **62.96%**
+- Second Class: **47.28%**
+- Third Class: **24.24%**
+
+First-class passengers had the highest survival rate, while third-class passengers had the lowest.
+
+### 📊 Visualization 3: Age Distribution
+
+Analyzed the distribution of passenger ages using a histogram with a KDE curve.
+
+**Key Finding:**
+
+The average passenger age was approximately **29.36 years**, providing an overview of the age distribution within the dataset.
+
+### 📊 Visualization 4: Fare vs Survival
+
+Used a box plot to compare ticket fares between passengers who survived and those who did not.
+
+**Key Findings:**
+- Average fare of survivors: **48.40**
+- Average fare of non-survivors: **22.12**
+
+Passengers who survived had a higher average ticket fare.
+
+### 💡 Key EDA Insights
+
+1. Gender was strongly associated with survival outcomes, with female passengers having a considerably higher survival rate.
+2. Passenger class played an important role in survival patterns, with first-class passengers showing the highest survival rate.
+3. The average age of passengers was approximately 29.36 years.
+4. Passengers who survived had a higher average ticket fare compared to non-survivors.
+5. Gender, passenger class, and ticket fare showed meaningful associations with passenger survival.
+
+---
+
+## 🤖 3. Machine Learning Model Development
+
+After completing data preprocessing and EDA, two classification algorithms were implemented to predict passenger survival.
+
+### Models Implemented
+
+**1. Logistic Regression**
+
+- Used as a baseline classification algorithm.
+- Applied feature scaling to numerical variables.
+- Used One-Hot Encoding for categorical variables.
+- Trained using Scikit-learn Pipeline.
+
+**2. Decision Tree Classifier**
+
+- Implemented a tree-based classification algorithm.
+- Used a maximum tree depth of 5.
+- Applied categorical encoding through a preprocessing pipeline.
+- Evaluated its ability to classify passenger survival.
+
+### 🔀 Train-Test Split
+
+The dataset was divided into training and testing subsets.
+
+| Parameter | Value |
+|---|---|
+| Training Data | 80% |
+| Testing Data | 20% |
+| Random State | 42 |
+| Stratification | Enabled |
+
+Stratified sampling was used to maintain the distribution of survival classes in both datasets.
+
+---
+
+## 📉 4. Model Performance Comparison
+
+Both models were evaluated using test accuracy and 5-fold cross-validation.
+
+| Evaluation Metric | Logistic Regression | Decision Tree |
+|---|---:|---:|
+| Test Accuracy | **80.45%** | 76.54% |
+| Mean 5-Fold CV Accuracy | 78.68% | **81.03%** |
+
+### 🔍 Model Evaluation
+
+- Logistic Regression achieved **80.45% test accuracy**.
+- Decision Tree achieved **76.54% test accuracy**.
+- Decision Tree achieved a higher mean cross-validation accuracy of **81.03%**.
+- Logistic Regression achieved a mean cross-validation accuracy of **78.68%**.
+
+**Observation:** Logistic Regression performed better on the selected test split, whereas Decision Tree demonstrated higher average accuracy across the five cross-validation folds.
+
+This comparison helped me understand why evaluating a machine learning model using multiple performance metrics is important.
+
+---
+
+## 🎯 5. Confusion Matrix Analysis
+
+A confusion matrix was generated for Logistic Regression because it achieved higher test accuracy on the selected test dataset.
+
+### Confusion Matrix
+
+```text
+[[98 12]
+ [23 46]]
+```
+
+| Metric | Value |
+|---|---:|
+| True Negatives (TN) | 98 |
+| False Positives (FP) | 12 |
+| False Negatives (FN) | 23 |
+| True Positives (TP) | 46 |
+
+### Interpretation
+
+The Logistic Regression model correctly classified 98 passengers who did not survive and 46 passengers who survived.
+
+However, it incorrectly classified 12 non-survivors as survivors and failed to identify 23 actual survivors.
+
+Overall, the model correctly classified 144 out of 179 test samples, achieving approximately **80.45% accuracy**.
+
+A classification report was also generated to examine precision, recall, and F1-score.
+
+---
+
+## 🧰 6. Technologies & Libraries Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Pandas | Data Manipulation and Analysis |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning and Model Evaluation |
+| Jupyter Notebook | Interactive Development Environment |
+| Git & GitHub | Version Control and Project Management |
+
+---
+
+## 🧠 7. Key Technical Skills Demonstrated
+
+Through this project, I gained hands-on experience with:
+
+- Data Loading and Exploration
+- Missing Value Detection and Treatment
+- Median and Mode Imputation
+- Categorical Feature Encoding
+- Feature Selection
+- Exploratory Data Analysis
+- Statistical Interpretation
+- Data Visualization
+- Logistic Regression
+- Decision Tree Classification
+- Train-Test Splitting
+- Machine Learning Pipelines
+- 5-Fold Cross-Validation
+- Confusion Matrix Analysis
+- Classification Report
+- Model Performance Comparison
+- Git and GitHub Version Control
+
+---
+
+## 📁 8. Project Structure
+
+```text
+veridantai-aiml-internship/
+│
+├── day01_iris.ipynb
+├── day02_titanic.ipynb
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 🏁 9. Final Conclusion
+
+The Titanic Survival Prediction project provided practical exposure to the end-to-end Machine Learning workflow.
+
+Starting from raw dataset exploration and missing value treatment, I performed data preprocessing, conducted Exploratory Data Analysis, developed two classification models, and evaluated their performance using test accuracy, 5-fold cross-validation, confusion matrix, and classification report.
+
+Comparing Logistic Regression and Decision Tree helped me understand the importance of model selection and performance evaluation.
+
+This project strengthened my understanding of Python-based data analysis and fundamental Machine Learning concepts while providing a practical foundation for working on real-world AI/ML problems.
+
+**Project Status: ✅ Completed**
+
+**Internship:** AI/ML Internship – Veridant AI Solution Private Limited
