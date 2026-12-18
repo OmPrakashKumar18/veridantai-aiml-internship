@@ -169,7 +169,7 @@ git clone https://github.com/OmPrakashKumar18/veridantai-aiml-internship.git
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Iris-Flower-Classification
+cd veridantai-aiml-internship
 ```
 
 ### Step 3: Install Required Libraries
