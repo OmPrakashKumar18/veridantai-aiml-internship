@@ -175,7 +175,7 @@ cd veridantai-aiml-internship
 ### Step 3: Install Required Libraries
 
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+pip install -r requirements.txt
 ```
 
 ### Step 4: Launch Jupyter Notebook
@@ -420,14 +420,13 @@ Stratified sampling was used to maintain the distribution of survival classes in
 
 ---
 
-## 📉 4. Model Performance Comparison
+### MOdel Performance Comparison
 
-Both models were evaluated using test accuracy and 5-fold cross-validation.
-
-| Evaluation Metric | Logistic Regression | Decision Tree |
-|---|---:|---:|
-| Test Accuracy | **80.45%** | 76.54% |
-| Mean 5-Fold CV Accuracy | 78.68% | **81.03%** |
+| Model| CV Mean | CV Std | Test Accuracy | Precision | Recall | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | 79.49% | 1.92% | 80.45% | 78.33% | 68.12% | 72.87% | 85.07%  |
+| Tuned Decision Tree | 82.31% | 1.51% | 77.09% | 75.00% | 60.87% | 67.20% | 80.23%  | 
+| Tuned Random Forest | 82.59% | 2.68% | 81.01% | 80.70% | 66.67% | 73.02% | 83.23%  |
 
 ### 🔍 Model Evaluation
 
@@ -444,31 +443,30 @@ This comparison helped me understand why evaluating a machine learning model usi
 
 ## 🎯 5. Confusion Matrix Analysis
 
-A confusion matrix was generated for Logistic Regression because it achieved higher test accuracy on the selected test dataset.
+Based on the 5-Fold Cross-Validation results, Decision Tree was selected as the final model for Day 2 because it achieved a higher mean CV accuracy of 81.03%, compared to 78.68% for Logistic Regression.
 
-### Confusion Matrix
+### Decision Tree Confusion Matrix
 
 ```text
-[[98 12]
- [23 46]]
+[[97 13]
+ [29 40]]
 ```
 
 | Metric | Value |
 |---|---:|
-| True Negatives (TN) | 98 |
-| False Positives (FP) | 12 |
-| False Negatives (FN) | 23 |
-| True Positives (TP) | 46 |
+| True Negatives (TN) | 97 |
+| False Positives (FP) | 13 |
+| False Negatives (FN) | 29 |
+| True Positives (TP) | 40 |
 
 ### Interpretation
 
-The Logistic Regression model correctly classified 98 passengers who did not survive and 46 passengers who survived.
+- The model correctly predicted 97 passengers who did not survive.
+- It correctly identified 40 passengers who survived.
+- It incorrectly predicted 13 non-survivors as survivors.
+- It failed to identify 29 actual survivors.
 
-However, it incorrectly classified 12 non-survivors as survivors and failed to identify 23 actual survivors.
-
-Overall, the model correctly classified 144 out of 179 test samples, achieving approximately **80.45% accuracy**.
-
-A classification report was also generated to examine precision, recall, and F1-score.
+The Decision Tree achieved 76.54% test accuracy and 81.03% mean cross-validation accuracy. Therefore, it was selected based on its stronger cross-validation performance.
 
 ---
 
@@ -518,6 +516,10 @@ veridantai-aiml-internship/
 │
 ├── day01_iris.ipynb
 ├── day02_titanic.ipynb
+├── day03_titanic_tuning.ipynb
+│
+├── titanic_model.joblib
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -684,18 +686,28 @@ Although Logistic Regression achieved a higher ROC-AUC of 85.07%, Tuned Random F
 
 ## 🔬 7. Feature Importance & Model Interpretability
 
-Analyzed the top 10 feature importances from the optimized Random Forest model.
+### Top 10 Feature Importance
 
-The most influential features included:
+The following table shows the top 10 features contributing to the Tuned Random Forest model's predictions.
 
-- Gender (Sex)
-- Fare per Person
-- Fare
-- Age
-- Passenger Class
-- Family Size
+| Rank | Feature | Importance |
+|---:|---|---:|
+| 1 | Sex (Female) | 0.187823 |
+| 2 | Sex (Male) | 0.174756 |
+| 3 | Fare per Person | 0.157631 |
+| 4 | Fare | 0.140724 |
+| 5 | Age | 0.132174 |
+| 6 | Passenger Class (Pclass) | 0.072478 |
+| 7 | Family Size | 0.042613 |
+| 8 | SibSp | 0.021528 |
+| 9 | Parch | 0.020948 |
+| 10 | Embarked (S) | 0.017870 |
 
-These findings highlight the importance of passenger demographics, ticket information, and family-related characteristics in survival prediction.
+### Key Observations
+
+- Gender was the most influential factor, with female and male categories having the highest feature importance.
+- Fare per Person, Fare, and Age also played important roles in survival predictions.
+- Passenger Class and Family Size contributed to the model's predictions, while SibSp, Parch, and Embarked (S) had comparatively lower importance.
 
 ---
 
@@ -743,6 +755,25 @@ Through this task, I gained practical experience in:
 - Saving and Reusing Trained ML Pipelines.
 
 ---
+
+## Day 3 – Daily Standup Update
+
+**Completed Today:**
+- Implemented feature engineering and preprocessing using Pipeline and ColumnTransformer.
+- Compared Logistic Regression, Decision Tree, and Random Forest using 5-Fold Cross Validation.
+- Performed hyperparameter tuning using GridSearchCV.
+- Evaluated models using Accuracy, Precision, Recall, F1 Score, and ROC-AUC.
+- Analyzed Top 10 Feature Importances.
+- Saved the final Random Forest pipeline using Joblib.
+- Tested survival predictions on two passengers.
+
+**Final Model:** Tuned Random Forest
+
+**CV Mean Accuracy:** 82.59%
+
+**Test Accuracy:** 81.01%
+
+**Status:** Day 3 tasks completed; final documentation and repository verification in progress.
 
 ## 📂 Project Deliverables
 
