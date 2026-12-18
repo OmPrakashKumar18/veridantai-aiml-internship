@@ -537,3 +537,225 @@ This project strengthened my understanding of Python-based data analysis and fun
 **Project Status: ✅ Completed**
 
 **Internship:** AI/ML Internship – Veridant AI Solution Private Limited
+
+
+# 🚢 Day 3 – Titanic Survival Prediction
+### Feature Engineering | Random Forest | Hyperparameter Optimization
+
+---
+
+## 🎯 Project Overview
+
+As part of my AI/ML Internship, Day 3 focused on developing and optimizing a Machine Learning classification pipeline using the Titanic Survival Prediction dataset.
+
+The objective was to improve predictive performance through feature engineering, structured data preprocessing, model comparison, and hyperparameter tuning.
+
+The project involved implementing multiple classification algorithms, evaluating their performance using cross-validation, and selecting the most suitable model based on comprehensive evaluation metrics.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Programming Language:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Model Optimization:** GridSearchCV
+- **Model Persistence:** Joblib
+- **Development Environment:** Jupyter Notebook
+
+---
+
+## ⚙️ Machine Learning Workflow
+
+```mermaid
+flowchart TD
+    A["Titanic Dataset"] --> B["Data Preprocessing"]
+    B --> C["Feature Engineering"]
+    C --> D["Pipeline & ColumnTransformer"]
+    D --> E["Model Training"]
+    E --> F["5-Fold Stratified Cross Validation"]
+    F --> G["GridSearchCV Optimization"]
+    G --> H["Model Evaluation"]
+    H --> I["Final Random Forest Model"]
+    I --> J["Model Saving & Prediction"]
+```
+
+---
+
+## 🔍 1. Feature Engineering
+
+Created three additional features to improve the predictive capabilities of the models.
+
+| Engineered Feature | Description |
+|---|---|
+| `family_size` | Total number of family members travelling together, including the passenger. |
+| `is_alone` | Identifies whether a passenger was travelling alone. |
+| `fare_per_person` | Calculates the individual fare based on family size. |
+
+These features provide additional information about passenger demographics and travelling patterns.
+
+---
+
+## 🧹 2. Data Preprocessing & Pipeline Development
+
+Implemented a structured preprocessing workflow using Scikit-learn.
+
+**Key Implementations:**
+- Handled missing numerical values using Median Imputation.
+- Handled missing categorical values using Most Frequent Imputation.
+- Applied StandardScaler for numerical features.
+- Used OneHotEncoder for categorical variables.
+- Combined preprocessing steps using Pipeline and ColumnTransformer.
+
+**Important:** Integrated preprocessing within the cross-validation pipeline to prevent data leakage between training and validation folds.
+
+---
+
+## 🤖 3. Model Development & Comparison
+
+Implemented and compared three Machine Learning classification algorithms:
+
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Random Forest Classifier
+
+Used **5-Fold Stratified Cross-Validation** to evaluate model performance and measure consistency across validation folds.
+
+---
+
+## 🎛️ 4. Hyperparameter Optimization – GridSearchCV
+
+Applied GridSearchCV to optimize Decision Tree and Random Forest models.
+
+### 🌳 Random Forest – Best Parameters
+
+| Parameter | Best Value |
+|---|---:|
+| n_estimators | 200 |
+| max_depth | 10 |
+| min_samples_split | 2 |
+| min_samples_leaf | 2 |
+
+**Best Cross-Validation Accuracy: 82.59%**
+
+### 🌱 Decision Tree – Best Parameters
+
+| Parameter | Best Value |
+|---|---:|
+| max_depth | 5 |
+
+**Best Cross-Validation Accuracy: 82.31%**
+
+---
+
+## 📊 5. Model Performance Comparison
+
+Evaluated the models using multiple performance metrics to understand their predictive effectiveness.
+
+| Model | CV Mean | CV Std | Test Accuracy | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 79.49% | 1.92% | 80.45% | 72.87% | **85.07%** |
+| Tuned Decision Tree | 82.31% | **1.51%** | 77.09% | 67.20% | 80.23% |
+| Tuned Random Forest | **82.59%** | 2.68% | **81.01%** | **73.02%** | 83.23% |
+
+### 📈 Evaluation Metrics
+
+- **Accuracy:** Measures the overall percentage of correct predictions.
+- **Precision:** Measures how many predicted survivors actually survived.
+- **Recall:** Measures how many actual survivors were correctly identified.
+- **F1 Score:** Balances precision and recall.
+- **ROC-AUC:** Measures the model's ability to distinguish between survival classes.
+
+---
+
+## 🏆 6. Final Model Selection
+
+Selected **Tuned Random Forest Classifier** as the final model based on its overall performance.
+
+### Key Performance Highlights
+
+- 🥇 **82.59%** Cross-Validation Accuracy
+- 🎯 **81.01%** Test Accuracy
+- 📊 **73.02%** F1 Score
+
+Although Logistic Regression achieved a higher ROC-AUC of 85.07%, Tuned Random Forest demonstrated the strongest overall balance across cross-validation accuracy, test accuracy, and F1 score.
+
+---
+
+## 🔬 7. Feature Importance & Model Interpretability
+
+Analyzed the top 10 feature importances from the optimized Random Forest model.
+
+The most influential features included:
+
+- Gender (Sex)
+- Fare per Person
+- Fare
+- Age
+- Passenger Class
+- Family Size
+
+These findings highlight the importance of passenger demographics, ticket information, and family-related characteristics in survival prediction.
+
+---
+
+## 📉 8. ROC Curve Analysis
+
+Compared the classification performance of all three models using ROC curves.
+
+| Model | ROC-AUC |
+|---|---:|
+| Logistic Regression | 0.8507 |
+| Tuned Random Forest | 0.8323 |
+| Tuned Decision Tree | 0.8023 |
+
+Logistic Regression achieved the highest ROC-AUC, while Tuned Random Forest achieved the highest cross-validation accuracy and test accuracy.
+
+---
+
+## 💾 9. Model Saving & Prediction Function
+
+- Saved the trained Random Forest pipeline using Joblib.
+- Model filename: `titanic_model.joblib`
+- Developed a reusable `predict_passenger()` function.
+- Generated survival predictions and probability scores for individual passenger records.
+
+### 🧪 Sample Prediction Results
+
+| Passenger | Predicted Survival Probability | Prediction |
+|---|---:|---|
+| Passenger 1 | 97.13% | Likely to Survive |
+| Passenger 2 | 16.95% | Likely to Not Survive |
+
+---
+
+## 📚 10. Key Learning Outcomes
+
+Through this task, I gained practical experience in:
+
+- Feature Engineering and Data Transformation.
+- Building leakage-safe Machine Learning Pipelines.
+- Stratified Cross-Validation.
+- Hyperparameter Optimization using GridSearchCV.
+- Classification Model Evaluation.
+- Model Interpretability using Feature Importance.
+- ROC Curve Analysis.
+- Saving and Reusing Trained ML Pipelines.
+
+---
+
+## 📂 Project Deliverables
+
+| Deliverable | File |
+|---|---|
+| Day 3 Jupyter Notebook | `day03_titanic_tuning.ipynb` |
+| Trained ML Pipeline | `titanic_model.joblib` |
+
+### 🔗 Project Notebook
+
+[View Day 3 – Titanic Survival Prediction](day03_titanic_tuning.ipynb)
+
+---
+
+**Internship Project:** Veridant AI Solution Private Limited  
+**Task:** Day 3 – Feature Engineering, Random Forest & Hyperparameter Tuning
