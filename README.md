@@ -420,13 +420,13 @@ Stratified sampling was used to maintain the distribution of survival classes in
 
 ---
 
-### MOdel Performance Comparison
+### Model Performance Comparison
 
-| Model| CV Mean | CV Std | Test Accuracy | Precision | Recall | F1 Score | ROC-AUC |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Logistic Regression | 79.49% | 1.92% | 80.45% | 78.33% | 68.12% | 72.87% | 85.07%  |
-| Tuned Decision Tree | 82.31% | 1.51% | 77.09% | 75.00% | 60.87% | 67.20% | 80.23%  | 
-| Tuned Random Forest | 82.59% | 2.68% | 81.01% | 80.70% | 66.67% | 73.02% | 83.23%  |
+| Model | Test Accuracy | Mean CV Accuracy |
+|---|---:|---:|
+| Logistic Regression | 80.45% | 78.68% |
+| Decision Tree | 76.54% | 81.03% |
+
 
 ### 🔍 Model Evaluation
 
@@ -654,11 +654,11 @@ Applied GridSearchCV to optimize Decision Tree and Random Forest models.
 
 Evaluated the models using multiple performance metrics to understand their predictive effectiveness.
 
-| Model | CV Mean | CV Std | Test Accuracy | F1 Score | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| Logistic Regression | 79.49% | 1.92% | 80.45% | 72.87% | **85.07%** |
-| Tuned Decision Tree | 82.31% | **1.51%** | 77.09% | 67.20% | 80.23% |
-| Tuned Random Forest | **82.59%** | 2.68% | **81.01%** | **73.02%** | 83.23% |
+| Model | CV Mean | CV Std | Test Accuracy | Precision | Recall | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | 79.49% | 1.92% | 80.45% | 78.33% | 68.12% | 72.87% | 85.07% |
+| Tuned Decision Tree | 82.31% | 1.51% | 77.09% | 75.00% | 60.87% | 67.20% | 80.23% |
+| Tuned Random Forest | 82.59% | 2.68% | 81.01% | 80.70% | 66.67% | 73.02% | 83.23% |
 
 ### 📈 Evaluation Metrics
 
