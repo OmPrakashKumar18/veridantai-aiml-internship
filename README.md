@@ -163,7 +163,7 @@ Follow these steps to run the project on your local machine.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/OmPrakashKumar18/veridantai-aiml-internship.git
 ```
 
 ### Step 2: Navigate to the Project Directory
