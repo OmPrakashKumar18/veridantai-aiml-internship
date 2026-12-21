@@ -74,6 +74,30 @@ However, its CV accuracy advantage over Decision Tree is only 0.28 percentage po
 
 The trained Random Forest pipeline was saved using Joblib as `titanic_model.joblib`.
 
+
+### Day 4 – California Housing Price Prediction
+
+Developed a Machine Learning regression pipeline to predict median house values using the California Housing dataset.
+
+- Dataset: California Housing Dataset (20,640 samples)
+- Feature Engineering: 3 additional features
+- Algorithms: Linear Regression, Ridge, Random Forest, Gradient Boosting
+- Cross-Validation: 5-Fold KFold
+- Hyperparameter Tuning: RandomizedSearchCV
+
+**Final Model Performance**
+
+| Metric | Result |
+|---|---:|
+| CV RMSE | 0.5090 |
+| Test RMSE | 0.5021 |
+| MAE | 0.3285 |
+| R² Score | 0.8076 |
+
+**Final Selection:** Tuned Random Forest Regressor based on its cross-validation and test performance.
+
+The trained model was saved as `housing_model.joblib` using Joblib.
+
 ## Technologies Used
 
 - Python
@@ -94,9 +118,11 @@ veridantai-aiml-internship/
 ├── day01_iris.ipynb
 ├── day02_titanic.ipynb
 ├── day03_titanic_tuning.ipynb
+├── day04_housing_regression.ipynb
 │
 ├── titanic_model.joblib
 ├── requirements.txt
+├── housing_model.joblib
 ├── README.md
 └── .gitignore
 ```
@@ -142,6 +168,10 @@ Open the required notebook to explore the implementation.
 - Model Evaluation and ROC-AUC
 - Feature Importance Analysis
 - Model Saving and Prediction
+- Regression Algorithms
+- K-Fold Cross-Validation
+- RandomizedSearchCV
+- Regression Model Evaluation
 
 ## Author
 
