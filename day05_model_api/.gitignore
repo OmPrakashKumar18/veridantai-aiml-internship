@@ -1,0 +1,12 @@
+# Virtual Environment
+.venv/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+
+# Pytest Cache
+.pytest_cache/
+
+# Streamlit Configuration
+.streamlit/
