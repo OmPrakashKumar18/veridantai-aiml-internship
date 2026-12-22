@@ -98,6 +98,28 @@ Developed a Machine Learning regression pipeline to predict median house values 
 
 The trained model was saved as `housing_model.joblib` using Joblib.
 
+
+### Day 5 – Model Deployment: FastAPI, Pytest & Streamlit
+
+Developed an end-to-end California Housing Price Prediction application by integrating the trained Day 4 Machine Learning model with FastAPI and Streamlit.
+
+**Key Implementations:**
+- Developed REST API using FastAPI.
+- Implemented input validation using Pydantic.
+- Created automated API tests using Pytest.
+- Successfully passed all 4 automated test cases.
+- Built an interactive Streamlit prediction interface.
+- Added pinned dependencies and professional documentation.
+- Captured Swagger, Pytest, and Streamlit screenshots.
+
+**Technologies:** Python, FastAPI, Uvicorn, Scikit-learn, Pandas, NumPy, Pydantic, Pytest, HTTPX, Streamlit.
+
+**Sample Prediction:** $418,938.29 USD
+
+**Project Folder:** [Day 5 – Model API](day05_model_api/)
+
+**Detailed Documentation:** [Day 5 README](day05_model_api/README.md)
+
 ## Technologies Used
 
 - Python
@@ -109,6 +131,13 @@ The trained model was saved as `housing_model.joblib` using Joblib.
 - Joblib
 - Jupyter Notebook
 - Git & GitHub
+- FastAPI – REST API Development and Model Serving
+- Uvicorn – ASGI Server
+- Pydantic – Input Validation
+- Pytest – Automated API Testing
+- HTTPX – API Testing Client
+- Streamlit – Interactive Prediction Interface
+- Requests – HTTP Communication
 
 ## Project Structure
 
@@ -120,9 +149,26 @@ veridantai-aiml-internship/
 ├── day03_titanic_tuning.ipynb
 ├── day04_housing_regression.ipynb
 │
+├── day05_model_api/
+│   ├── app/
+│   │   └── main.py
+│   │
+│   ├── tests/
+│   │   └── test_api.py
+│   │
+│   ├── docs/
+│   │   ├── pytest_results.png
+│   │   ├── streamlit_app.png
+│   │   └── swagger_prediction.png
+│   │
+│   ├── streamlit_app.py
+│   ├── requirements.txt
+│   ├── README.md
+│   └── .gitignore
+│
 ├── titanic_model.joblib
+├── housing_model.joblib (generated locally)
 ├── requirements.txt
-├── housing_model.joblib
 ├── README.md
 └── .gitignore
 ```
@@ -172,6 +218,16 @@ Open the required notebook to explore the implementation.
 - K-Fold Cross-Validation
 - RandomizedSearchCV
 - Regression Model Evaluation
+- Machine Learning Model Deployment
+- REST API Development using FastAPI
+- Input Validation using Pydantic
+- Automated API Testing using Pytest
+- API Testing with FastAPI TestClient
+- Interactive Web Applications using Streamlit
+- Model Integration with Backend Services
+- Dependency Management and Version Pinning
+- Reproducible Application Development
+- Git Commit and Push Workflow
 
 ## Author
 
