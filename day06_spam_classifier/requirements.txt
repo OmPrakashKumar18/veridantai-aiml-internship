@@ -7,5 +7,5 @@ joblib
 fastapi
 uvicorn
 pytest
-httpx
+httpx2
 ipykernel
