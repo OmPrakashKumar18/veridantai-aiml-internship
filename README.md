@@ -120,6 +120,20 @@ Developed an end-to-end California Housing Price Prediction application by integ
 
 **Detailed Documentation:** [Day 5 README](day05_model_api/README.md)
 
+
+### Day 6 – SMS Spam Classification
+
+Developed an end-to-end SMS Spam Classification system using Natural Language Processing (NLP) and TF-IDF vectorization. Implemented and evaluated Multinomial Naive Bayes, Logistic Regression, and Linear SVM models, selecting Linear SVM as the best-performing model. Integrated the trained classifier with a FastAPI REST API and validated its functionality through automated Pytest cases.
+
+**Key Result:** Achieved 98.45% test accuracy with the selected Linear SVM model.
+
+**Highlights:**
+- Text preprocessing and exploratory data analysis.
+- Model comparison and performance evaluation.
+- FastAPI-based SMS classification endpoint.
+- Automated API testing and model serialization.
+
+
 ## Technologies Used
 
 - Python
@@ -138,6 +152,13 @@ Developed an end-to-end California Housing Price Prediction application by integ
 - HTTPX – API Testing Client
 - Streamlit – Interactive Prediction Interface
 - Requests – HTTP Communication
+- Natural Language Processing (NLP) – Text Processing
+- TF-IDF Vectorization – Text Feature Extraction
+- Multinomial Naive Bayes – Text Classification
+- Logistic Regression – Classification Model
+- Linear Support Vector Machine (SVM) – Classification Model
+- Pydantic – Data Validation
+- HTTPX – API Testing Support
 
 ## Project Structure
 
@@ -152,22 +173,41 @@ veridantai-aiml-internship/
 ├── day05_model_api/
 │   ├── app/
 │   │   └── main.py
-│   │
 │   ├── tests/
 │   │   └── test_api.py
-│   │
 │   ├── docs/
 │   │   ├── pytest_results.png
 │   │   ├── streamlit_app.png
 │   │   └── swagger_prediction.png
-│   │
 │   ├── streamlit_app.py
 │   ├── requirements.txt
 │   ├── README.md
 │   └── .gitignore
 │
+├── day06_spam_classifier/
+│   ├── app/
+│   │   └── main.py
+│   ├── data/
+│   │   └── SMSSpamCollection
+│   ├── models/
+│   │   └── spam_classifier.joblib
+│   ├── notebooks/
+│   │   └── spam_analysis.ipynb
+│   ├── screenshots/
+│   │   ├── day06_pytest_results.png
+│   │   ├── swagger_ham_test.png
+│   │   └── swagger_spam_test.png
+│   ├── src/
+│   │   ├── train.py
+│   │   └── predict.py
+│   ├── tests/
+│   │   └── test_api.py
+│   ├── requirements.txt
+│   ├── README.md
+│   └── .gitignore
+│
 ├── titanic_model.joblib
-├── housing_model.joblib (generated locally)
+├── housing_model.joblib
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -228,6 +268,16 @@ Open the required notebook to explore the implementation.
 - Dependency Management and Version Pinning
 - Reproducible Application Development
 - Git Commit and Push Workflow
+- Learned Natural Language Processing (NLP) techniques for processing and analyzing text messages.
+- Understood TF-IDF Vectorization for converting text data into numerical features.
+- Learned to handle imbalanced text datasets and analyze spam/ham distribution.
+- Compared Multinomial Naive Bayes, Logistic Regression, and Linear SVM for text classification.
+- Applied Stratified 5-Fold Cross-Validation for reliable model evaluation.
+- Learned precision, recall, and F1-score analysis to evaluate spam detection performance.
+- Understood how to serialize and reuse trained NLP models for prediction.
+- Implemented real-time SMS spam classification through a FastAPI endpoint.
+- Performed API validation and automated testing for spam, ham, and invalid input scenarios.
+- Learned to organize an end-to-end machine learning project with separate data, source code, model, API, and testing components.
 
 ## Author
 
