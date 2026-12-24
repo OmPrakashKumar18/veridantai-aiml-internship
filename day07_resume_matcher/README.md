@@ -56,3 +56,21 @@ This resume contains Python, FastAPI, Django, PostgreSQL, MySQL, Redis and REST 
 The system achieved a macro-average Precision@3 of 93.33% across five job descriptions.
 
 The evaluation demonstrates that TF-IDF and cosine similarity can provide useful baseline resume rankings. However, keyword-based matching has limitations when interpreting transferable skills and contextual job requirements.
+
+## Fairness, Bias and Responsible Ranking
+
+Automated resume ranking systems can introduce several risks:
+
+1. TF-IDF keyword matching may overlook transferable skills and equivalent technical experience when candidates use different terminology.
+2. Candidates with non-traditional career paths may receive lower rankings because their resumes contain fewer exact keywords from the job description.
+3. Limited or unrepresentative datasets may produce ranking results that do not generalize to diverse real-world applicants.
+4. Similarity scores measure textual overlap, not actual technical ability, professional potential or future job performance.
+5. Automated ranking should support human decision-making rather than replace recruiters or determine hiring decisions independently.
+
+### Fairness Measures Implemented
+
+- Names, gender, age and college information are excluded from the resume dataset.
+- Matching is based on job-related skills, technologies and experience descriptions.
+- Manual relevance labels are established before algorithmic evaluation.
+- Ranking results are evaluated using Precision@3.
+- Human review is recommended before making recruitment decisions.

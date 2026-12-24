@@ -1,0 +1,13 @@
+# Day 7 - Resume to Job Matching System
+
+# Machine Learning
+numpy==2.5.5
+scikit-learn==1.10.0
+
+# API Development
+fastapi==0.168.4
+uvicorn==0.58.0
+
+# API Testing
+pytest==9.2.0
+httpx2==2.18.1
