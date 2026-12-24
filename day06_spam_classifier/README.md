@@ -358,3 +358,40 @@ This project demonstrates an end-to-end SMS Spam Classification workflow, includ
 The Linear SVM model achieved the best overall performance among the evaluated classifiers and was successfully integrated into a FastAPI application.
 
 **Project Status: Core Implementation and API Testing Completed.**
+
+## Error Analysis and Misclassification Review
+
+### Overview
+
+The Linear SVM classifier produced 16 misclassified predictions on the test dataset. The first 10 misclassified SMS messages were examined to identify potential causes of classification errors.
+
+All 10 reviewed messages were actual spam messages incorrectly classified as ham, representing False Negative predictions.
+
+### Misclassification Analysis
+
+| No. | Misclassification Case | Potential Reason |
+|---|---|---|
+| 1 | Adult video promotional message | Unusual URL patterns and uncommon text features reduced classification accuracy. |
+| 2 | Ringtone notification | Service-notification wording and spelling variations resembled legitimate messages. |
+| 3 | Burger King promotional offer | Brand-related and sports-related vocabulary resembled ordinary marketing communication. |
+| 4 | New Year event ticket promotion | Event announcement formatting and scheduling information weakened spam indicators. |
+| 5 | RingtoneKing shortcode message | Extremely short text provided insufficient contextual information for reliable classification. |
+| 6 | Adult image promotion | Conversational sentence structure reduced the visibility of promotional intent. |
+| 7 | Premium-rate adult service advertisement | Uncommon phrases and phone-number patterns were not sufficiently recognized by the model. |
+| 8 | Informal adult promotional message | Slang, abbreviations, and conversational expressions created vocabulary-related challenges. |
+| 9 | Hotel invitation with premium-rate contact information | Personal conversational wording masked important promotional and billing indicators. |
+| 10 | Repeated adult service advertisement | Similar promotional templates and uncommon vocabulary were not adequately represented in training data. |
+
+### Key Observations
+
+1. The model struggled with informal language, spelling variations, and uncommon vocabulary.
+2. Short messages provided limited textual information for reliable classification.
+3. Promotional messages sometimes resembled legitimate personal notifications.
+4. TF-IDF primarily captures word and phrase frequency rather than deeper contextual meaning.
+5. Class imbalance and limited representation of certain spam patterns may contribute to False Negative predictions.
+
+### Conclusion
+
+The error analysis highlights the limitations of traditional TF-IDF-based text classification when handling unusual promotional language, short messages, slang, and context-dependent expressions.
+
+Future improvements may include text normalization, additional representative training examples, class-weight adjustment, and contextual NLP techniques.
