@@ -1,0 +1,66 @@
+{
+  "evaluation_method": "Manual relevance labeling performed before running the matching algorithm.",
+
+  "labeling_criteria": [
+    "Relevant technical skills",
+    "Job role compatibility",
+    "Required tools and technologies",
+    "Relevant project experience",
+    "Alignment with job responsibilities"
+  ],
+
+  "relevance_labels": [
+    {
+      "job_id": "J001",
+      "job_title": "Python Developer",
+      "relevant_resume_ids": [
+        "R001",
+        "R003",
+        "R011"
+      ],
+      "reason": "These resumes demonstrate strong Python programming, backend development, FastAPI or Django, REST API and database experience."
+    },
+    {
+      "job_id": "J002",
+      "job_title": "Data Scientist",
+      "relevant_resume_ids": [
+        "R004",
+        "R005",
+        "R006"
+      ],
+      "reason": "These resumes demonstrate data analysis, Python, statistics, predictive analytics, SQL and machine learning experience."
+    },
+    {
+      "job_id": "J003",
+      "job_title": "Machine Learning Engineer",
+      "relevant_resume_ids": [
+        "R007",
+        "R008",
+        "R009"
+      ],
+      "reason": "These resumes demonstrate machine learning, deep learning, model development, deployment or computer vision experience."
+    },
+    {
+      "job_id": "J004",
+      "job_title": "Backend Developer",
+      "relevant_resume_ids": [
+        "R001",
+        "R003",
+        "R010",
+        "R011",
+        "R012"
+      ],
+      "reason": "These resumes demonstrate backend application development, REST APIs, databases, server-side programming and backend architecture."
+    },
+    {
+      "job_id": "J005",
+      "job_title": "NLP Engineer",
+      "relevant_resume_ids": [
+        "R013",
+        "R014",
+        "R015"
+      ],
+      "reason": "These resumes demonstrate NLP, text processing, TF-IDF, transformers, embeddings, text classification or information retrieval."
+    }
+  ]
+}

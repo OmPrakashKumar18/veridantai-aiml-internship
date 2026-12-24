@@ -1,0 +1,64 @@
+{
+  "resumes": [
+    {
+      "resume_id": "R001",
+      "resume_text": "Python Developer skilled in Python, FastAPI, Django, Flask, REST API development, SQL, PostgreSQL, Git, Docker and pytest. Developed scalable backend applications, authentication systems and API integration projects. Experienced in database management, debugging and backend development."
+    },
+    {
+      "resume_id": "R002",
+      "resume_text": "Python Developer experienced in Python programming, Pandas, NumPy, SQL, Flask, automation and data processing. Developed Python automation scripts, data extraction tools, reporting applications and database-connected applications. Familiar with REST APIs, Git and software testing."
+    },
+    {
+      "resume_id": "R003",
+      "resume_text": "Python Software Developer with experience in Python, Django, Django REST Framework, FastAPI, PostgreSQL, MySQL, Redis and REST APIs. Developed CRUD applications, authentication modules, backend services and database integration systems. Skilled in pytest, Git and software debugging."
+    },
+    {
+      "resume_id": "R004",
+      "resume_text": "Data Scientist skilled in Python, Pandas, NumPy, Scikit-learn, Statistics, SQL, Matplotlib and Seaborn. Developed predictive analytics models, performed exploratory data analysis, feature engineering, regression and classification. Experienced in statistical modeling, data visualization and machine learning evaluation."
+    },
+    {
+      "resume_id": "R005",
+      "resume_text": "Data Analyst and Data Scientist with experience in Python, SQL, Excel, Power BI, Tableau, Pandas, NumPy and Statistics. Developed analytical dashboards, business reports and data-driven insights. Skilled in data cleaning, exploratory data analysis, statistical analysis and data visualization."
+    },
+    {
+      "resume_id": "R006",
+      "resume_text": "Data Scientist experienced in Python, Scikit-learn, Pandas, NumPy, SciPy, Statistics and SQL. Developed forecasting models, predictive analytics solutions and classification systems. Skilled in feature selection, hypothesis testing, model evaluation, data preprocessing and analytical reporting."
+    },
+    {
+      "resume_id": "R007",
+      "resume_text": "Machine Learning Engineer skilled in Python, Scikit-learn, TensorFlow, PyTorch, Machine Learning, Deep Learning, feature engineering and model evaluation. Developed classification and regression models, optimized algorithms and built reusable ML pipelines. Familiar with Docker, FastAPI and model deployment."
+    },
+    {
+      "resume_id": "R008",
+      "resume_text": "Machine Learning Operations Engineer experienced in Python, Docker, Kubernetes, MLflow, FastAPI, AWS, CI/CD and model deployment. Developed model serving APIs, automated ML pipelines, model monitoring systems and deployment workflows. Skilled in production machine learning infrastructure and cloud technologies."
+    },
+    {
+      "resume_id": "R009",
+      "resume_text": "Machine Learning Engineer specializing in Computer Vision, Python, OpenCV, PyTorch, TensorFlow and Deep Learning. Developed image classification, object detection and facial recognition systems. Experienced in convolutional neural networks, model training, dataset preparation, feature extraction and performance evaluation."
+    },
+    {
+      "resume_id": "R010",
+      "resume_text": "Backend Developer experienced in Java, Spring Boot, Microservices, REST APIs, MySQL, PostgreSQL, Hibernate, Docker and Git. Developed scalable server-side applications, database-driven systems and secure backend services. Skilled in API testing, authentication and software architecture."
+    },
+    {
+      "resume_id": "R011",
+      "resume_text": "Backend Developer skilled in Python, FastAPI, Django, REST API development, PostgreSQL, SQL, Redis, authentication and Docker. Developed scalable backend services, API integration systems and database-driven applications. Experienced in pytest, Git, server-side programming and application testing."
+    },
+    {
+      "resume_id": "R012",
+      "resume_text": "Backend Software Engineer experienced in Java, Spring Boot, Python, Kafka, Redis, MySQL, PostgreSQL, Microservices and REST APIs. Developed distributed systems, high-performance backend applications and database integration services. Familiar with Kubernetes, Docker, CI/CD and cloud infrastructure."
+    },
+    {
+      "resume_id": "R013",
+      "resume_text": "NLP Engineer skilled in Python, Natural Language Processing, NLTK, spaCy, TF-IDF, Text Classification, Sentiment Analysis and text preprocessing. Developed document classification systems, text analysis tools and chatbot applications. Experienced in tokenization, stemming, lemmatization and machine learning evaluation."
+    },
+    {
+      "resume_id": "R014",
+      "resume_text": "NLP Research Engineer experienced in Python, Transformers, BERT, Hugging Face, PyTorch, Natural Language Processing and Deep Learning. Developed named entity recognition, text summarization and transformer-based language applications. Skilled in semantic embeddings, fine-tuning and NLP model evaluation."
+    },
+    {
+      "resume_id": "R015",
+      "resume_text": "NLP and Information Retrieval Developer skilled in Python, Text Mining, TF-IDF, Word Embeddings, Sentence Transformers, Vector Search, NLTK and spaCy. Developed semantic search systems, document retrieval applications and automated text processing workflows. Experienced in text classification, tokenization and information extraction."
+    }
+  ]
+}
