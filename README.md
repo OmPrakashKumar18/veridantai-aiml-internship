@@ -133,6 +133,22 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - FastAPI-based SMS classification endpoint.
 - Automated API testing and model serialization.
 
+## Day 7 – Resume to Job Matching System
+
+**Project:** AI-Based Resume-to-Job Matching using TF-IDF and Cosine Similarity.
+
+**Key Deliverables:**
+- Created 15 fictional resumes and 5 job descriptions.
+- Implemented TF-IDF-based resume ranking and keyword matching.
+- Achieved 93.33% Macro Average Precision@3.
+- Analyzed 4 ranking errors and documented fairness considerations.
+- Developed a FastAPI application with a `POST /match` endpoint.
+- Successfully passed all 11 Pytest cases and tested all 5 job roles through Swagger UI.
+- Configured an independent virtual environment and verified dependencies.
+- Completed 3 GitHub commits and successfully pushed all changes.
+
+**Detailed Documentation:** [Day 7 – Resume Matching System](./day07_resume_matcher/README.md)
+
 
 ## Technologies Used
 
@@ -147,18 +163,21 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - Git & GitHub
 - FastAPI – REST API Development and Model Serving
 - Uvicorn – ASGI Server
-- Pydantic – Input Validation
-- Pytest – Automated API Testing
-- HTTPX – API Testing Client
+- Pydantic – Request and Response Validation
+- Pytest – Automated Testing
+- HTTPX2 – API Testing Client
 - Streamlit – Interactive Prediction Interface
 - Requests – HTTP Communication
 - Natural Language Processing (NLP) – Text Processing
 - TF-IDF Vectorization – Text Feature Extraction
+- Cosine Similarity – Resume-to-Job Matching and Ranking
 - Multinomial Naive Bayes – Text Classification
 - Logistic Regression – Classification Model
 - Linear Support Vector Machine (SVM) – Classification Model
-- Pydantic – Data Validation
-- HTTPX – API Testing Support
+- Swagger UI – Interactive API Documentation and Testing
+- OpenAPI – API Specification and Documentation
+- JSON – Dataset Storage and Management
+- Python Virtual Environment (venv) – Dependency Isolation
 
 ## Project Structure
 
@@ -195,6 +214,7 @@ veridantai-aiml-internship/
 │   │   └── spam_analysis.ipynb
 │   ├── screenshots/
 │   │   ├── day06_pytest_results.png
+│   │   ├── swagger_overview.png
 │   │   ├── swagger_ham_test.png
 │   │   └── swagger_spam_test.png
 │   ├── src/
@@ -202,6 +222,47 @@ veridantai-aiml-internship/
 │   │   └── predict.py
 │   ├── tests/
 │   │   └── test_api.py
+│   ├── requirements.txt
+│   ├── README.md
+│   └── .gitignore
+│
+├── day07_resume_matcher/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── matcher.py
+│   │   └── schemas.py
+│   │
+│   ├── data/
+│   │   ├── resumes.json
+│   │   ├── job_descriptions.json
+│   │   └── relevance_labels.json
+│   │
+│   ├── tests/
+│   │   ├── __init__.py
+│   │   ├── test_api.py
+│   │   └── test_matcher.py
+│   │
+│   ├── screenshots/
+│   │   ├── swagger_python_developer_1.png
+│   │   ├── swagger_python_developer_2.png
+│   │   ├── swagger_python_developer_3.png
+│   │   ├── swagger_data_scientist_1.png
+│   │   ├── swagger_data_scientist_2.png
+│   │   ├── swagger_data_scientist_3.png
+│   │   ├── swagger_ml_engineer_1.png
+│   │   ├── swagger_ml_engineer_2.png
+│   │   ├── swagger_ml_engineer_3.png
+│   │   ├── swagger_backend_developer_1.png
+│   │   ├── swagger_backend_developer_2.png
+│   │   ├── swagger_backend_developer_3.png
+│   │   ├── swagger_nlp_engineer_1.png
+│   │   ├── swagger_nlp_engineer_2.png
+│   │   └── swagger_nlp_engineer_3.png
+│   │
+│   ├── scripts/
+│   │   └── evaluate.py
+│   │
 │   ├── requirements.txt
 │   ├── README.md
 │   └── .gitignore
@@ -244,40 +305,47 @@ Open the required notebook to explore the implementation.
 ## Key Learnings
 
 - Data Cleaning and Preprocessing
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Data Visualization
-- Classification Algorithms
+- Classification and Regression Algorithms
 - Feature Engineering
 - Machine Learning Pipelines
-- Stratified Cross-Validation
-- Hyperparameter Tuning using GridSearchCV
-- Model Evaluation and ROC-AUC
+- Stratified Cross-Validation and K-Fold Cross-Validation
+- Hyperparameter Tuning using GridSearchCV and RandomizedSearchCV
+- Model Evaluation, ROC-AUC and Regression Metrics
 - Feature Importance Analysis
-- Model Saving and Prediction
-- Regression Algorithms
-- K-Fold Cross-Validation
-- RandomizedSearchCV
-- Regression Model Evaluation
+- Model Saving, Serialization and Prediction
 - Machine Learning Model Deployment
 - REST API Development using FastAPI
-- Input Validation using Pydantic
-- Automated API Testing using Pytest
-- API Testing with FastAPI TestClient
+- Input and Output Validation using Pydantic
+- Automated API Testing using Pytest and FastAPI TestClient
+- API Testing with HTTPX2
 - Interactive Web Applications using Streamlit
 - Model Integration with Backend Services
-- Dependency Management and Version Pinning
+- Dependency Management, Version Pinning and Virtual Environments
 - Reproducible Application Development
-- Git Commit and Push Workflow
-- Learned Natural Language Processing (NLP) techniques for processing and analyzing text messages.
-- Understood TF-IDF Vectorization for converting text data into numerical features.
-- Learned to handle imbalanced text datasets and analyze spam/ham distribution.
-- Compared Multinomial Naive Bayes, Logistic Regression, and Linear SVM for text classification.
-- Applied Stratified 5-Fold Cross-Validation for reliable model evaluation.
-- Learned precision, recall, and F1-score analysis to evaluate spam detection performance.
-- Understood how to serialize and reuse trained NLP models for prediction.
-- Implemented real-time SMS spam classification through a FastAPI endpoint.
-- Performed API validation and automated testing for spam, ham, and invalid input scenarios.
-- Learned to organize an end-to-end machine learning project with separate data, source code, model, API, and testing components.
+- Git Version Control, Commit and Push Workflow
+- Natural Language Processing (NLP) for Text Processing and Analysis
+- TF-IDF Vectorization for Text Feature Extraction
+- Handling Imbalanced Text Datasets
+- Comparison of Multinomial Naive Bayes, Logistic Regression and Linear SVM
+- Precision, Recall and F1-Score Analysis
+- NLP Model Serialization and Reusable Prediction Systems
+- End-to-End SMS Spam Classification and API Integration
+- Resume-to-Job Matching using TF-IDF and Cosine Similarity
+- Resume Ranking and Top-K Candidate Retrieval
+- Manual Relevance Labeling for Ranking Evaluation
+- Precision@3 Evaluation and Macro-Average Performance Analysis
+- Ranking Error Analysis, including False Positives and False Negatives
+- Matched Keyword Extraction and Similarity Score Interpretation
+- Fairness, Bias Awareness and Responsible AI in Automated Resume Screening
+- JSON-Based Dataset Management and Validation
+- FastAPI-Based Resume Matching API Development
+- Swagger UI and OpenAPI-Based API Documentation and Testing
+- Independent Project Environment Setup and Dependency Verification
+- Unit Testing and API Integration Testing using Pytest
+- Organizing End-to-End AI/ML Projects with Modular Architecture
+
 
 ## Author
 
