@@ -176,24 +176,90 @@ Five configurations were evaluated:
 
 ## 9. Evaluation Results
 
-Average Precision@3 across five job descriptions:
+The resume matching system was evaluated across five job descriptions using five matching configurations:
 
-| Matching Method | Average Precision@3 |
-|---|---:|
-| TF-IDF | 93.33% |
-| Sentence Embeddings | 100% |
-| Hybrid (30% TF-IDF) | 100% |
-| Hybrid (50% TF-IDF) | 100% |
-| Hybrid (70% TF-IDF) | 93.33% |
+1. TF-IDF
+2. Sentence Embeddings
+3. Hybrid (30% TF-IDF)
+4. Hybrid (50% TF-IDF)
+5. Hybrid (70% TF-IDF)
 
-The evaluation produced 25 records, covering all five jobs and five matching configurations.
+### A. Per-Job Precision@3 Comparison
 
-### Key Observations
+The following table presents the Precision@3 results for each job description across all five matching configurations.
 
-- Sentence embeddings improved the Python Developer ranking by identifying an additional relevant resume.
-- Semantic matching identified R017 for the Data Scientist role, replacing R005 in the top three.
-- For the Backend Developer role, R012 entered the embedding-based top three, replacing R001.
-- Hybrid scoring achieved 100% average Precision@3 with TF-IDF weights of 0.3 and 0.5 on this dataset.
+| Job Description | TF-IDF | Embedding | Hybrid (0.3) | Hybrid (0.5) | Hybrid (0.7) |
+|---|---:|---:|---:|---:|---:|
+| Python Developer | 66.67% | 100% | 100% | 100% | 66.67% |
+| Data Scientist | 100% | 100% | 100% | 100% | 100% |
+| Machine Learning Engineer | 100% | 100% | 100% | 100% | 100% |
+| Backend Developer | 100% | 100% | 100% | 100% | 100% |
+| NLP Engineer | 100% | 100% | 100% | 100% | 100% |
+| **Average** | **93.33%** | **100%** | **100%** | **100%** | **93.33%** |
+
+The evaluation generated 25 records, covering five job descriptions and five matching configurations.
+
+### B. Analysis of Ranking Changes
+
+Sentence embeddings identified several ranking changes compared with traditional TF-IDF matching.
+
+**1. Python Developer (J001)**
+
+- TF-IDF Top 3: R001, R011, R002
+- Embedding Top 3: R001, R003, R011
+
+Resume R003 describes Python software development, Django REST Framework, FastAPI, backend services and database integration. Semantic matching identified its stronger contextual alignment with the Python Developer role, replacing R002 in the Top 3.
+
+This change improved Precision@3 from 66.67% to 100%.
+
+**2. Data Scientist (J002)**
+
+- TF-IDF Top 3: R004, R005, R006
+- Embedding Top 3: R004, R006, R017
+
+Resume R017 describes data preparation, statistical analysis, predictive modeling and analytical problem-solving using different wording. Sentence embeddings identified these contextual similarities and ranked R017 in the Top 3 instead of R005.
+
+Both resumes are relevant according to the manual labels, so Precision@3 remained 100%.
+
+**3. Backend Developer (J004)**
+
+- TF-IDF Top 3: R011, R010, R001
+- Embedding Top 3: R010, R011, R012
+
+Resume R012 highlights distributed systems, microservices, database integration and scalable backend applications. Embedding-based matching recognized these related concepts and ranked R012 in the Top 3 instead of R001.
+
+Both resumes are relevant according to the manual labels, so Precision@3 remained 100%.
+
+These examples demonstrate how semantic embeddings can identify relevant experience even when the wording differs from the job description.
+
+### C. Hybrid Scoring Analysis
+
+Hybrid matching combines keyword-based TF-IDF scores with semantic embedding scores.
+
+The following TF-IDF weights were evaluated:
+
+- 0.3: 30% TF-IDF and 70% Embedding
+- 0.5: 50% TF-IDF and 50% Embedding
+- 0.7: 70% TF-IDF and 30% Embedding
+
+Hybrid configurations with weights 0.3 and 0.5 achieved 100% average Precision@3. The configuration with weight 0.7 achieved 93.33%.
+
+This indicates that the balance between keyword matching and semantic similarity can influence resume rankings.
+
+### D. Key Observations
+
+- TF-IDF achieved 93.33% average Precision@3.
+- Sentence embeddings achieved 100% average Precision@3.
+- Hybrid scoring with TF-IDF weights of 0.3 and 0.5 also achieved 100%.
+- Hybrid scoring with a TF-IDF weight of 0.7 achieved 93.33%.
+- Semantic matching changed the Top 3 rankings for Python Developer, Data Scientist and Backend Developer roles.
+
+### E. Evaluation Limitations
+
+The results are based on a small experimental dataset containing 20 synthetic resumes and five job descriptions. Relevance labels were assigned manually, and therefore may involve subjective judgments.
+
+A small dataset can produce optimistic evaluation scores because a few ranking changes can significantly affect the average Precision@3. These results should not be considered a guarantee of real-world recruitment performance. Larger, more diverse datasets and real-world evaluations are required to assess the system's generalization ability.
+
 
 ## 10. Dataset Limitations
 
