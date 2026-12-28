@@ -3,3 +3,8 @@
 README_backup.md
 
 housing_model.joblib
+# Python environment and cache
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
