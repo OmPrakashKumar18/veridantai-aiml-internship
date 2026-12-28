@@ -150,6 +150,34 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 **Detailed Documentation:** [Day 7 – Resume Matching System](./day07_resume_matcher/README.md)
 
 
+## Day 8 – Smart Resume Matching: Semantic Embeddings & Hybrid Scoring
+
+**Objective:** Developed an intelligent resume-job matching system by comparing traditional TF-IDF with semantic embeddings and hybrid scoring.
+
+**Key Highlights:**
+- Implemented TF-IDF and Sentence Transformers (`all-MiniLM-L6-v2`).
+- Developed hybrid matching using three different scoring weights.
+- Evaluated resume rankings using Precision@3 across five job descriptions.
+- Integrated matching methods into a FastAPI REST API.
+- Implemented automated testing with Pytest (6/6 tests passed).
+
+**Evaluation Results:**
+
+| Matching Method | Average Precision@3 |
+|---|---:|
+| TF-IDF | 93.33% |
+| Sentence Embeddings | 100% |
+| Hybrid (0.3) | 100% |
+| Hybrid (0.5) | 100% |
+| Hybrid (0.7) | 93.33% |
+
+**Technologies:** Python, Scikit-learn, Sentence Transformers, FastAPI, Pytest.
+
+**Project Directory:** [`day08_semantic_matcher/`](day08_semantic_matcher/)
+
+**Detailed Documentation:** [Day 8 README](day08_semantic_matcher/README.md)
+
+
 ## Technologies Used
 
 - Python
@@ -178,6 +206,12 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - OpenAPI – API Specification and Documentation
 - JSON – Dataset Storage and Management
 - Python Virtual Environment (venv) – Dependency Isolation
+- Sentence Transformers – Semantic Embedding Generation
+- all-MiniLM-L6-v2 – Pre-trained Sentence Transformer Model
+- Hybrid Scoring – Weighted Combination of TF-IDF and Embedding Similarity Scores
+- Semantic Similarity – Context-Aware Resume-to-Job Matching
+- CSV – Evaluation Results and Performance Reporting
+
 
 ## Project Structure
 
@@ -244,6 +278,7 @@ veridantai-aiml-internship/
 │   │   └── test_matcher.py
 │   │
 │   ├── screenshots/
+│   │   ├── day07_pytest_results.png
 │   │   ├── swagger_python_developer_1.png
 │   │   ├── swagger_python_developer_2.png
 │   │   ├── swagger_python_developer_3.png
@@ -262,10 +297,36 @@ veridantai-aiml-internship/
 │   │
 │   ├── scripts/
 │   │   └── evaluate.py
-│   │
 │   ├── requirements.txt
 │   ├── README.md
 │   └── .gitignore
+│
+├── day08_semantic_matcher/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   └── matcher.py
+│   │
+│   ├── data/
+│   │   ├── resumes.json
+│   │   ├── job_descriptions.json
+│   │   └── relevance_labels.json
+│   │
+│   ├── scripts/
+│   │   └── evaluate.py
+│   │
+│   ├── tests/
+│   │   └── test_matcher.py
+│   │
+│   ├── screenshots/
+│   │   ├── day08_pytest_results.png
+│   │   ├── day08_swagger_response_1.png
+│   │   ├── day08_swagger_response_2.png
+│   │   └── day08_swagger_response_3.png
+│   │
+│   ├── evaluation_results.csv
+│   ├── requirements.txt
+│   └── README.md
 │
 ├── titanic_model.joblib
 ├── housing_model.joblib
@@ -304,6 +365,7 @@ Open the required notebook to explore the implementation.
 
 ## Key Learnings
 
+### Data Analysis and Machine Learning
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
 - Data Visualization
@@ -315,37 +377,54 @@ Open the required notebook to explore the implementation.
 - Model Evaluation, ROC-AUC and Regression Metrics
 - Feature Importance Analysis
 - Model Saving, Serialization and Prediction
-- Machine Learning Model Deployment
-- REST API Development using FastAPI
-- Input and Output Validation using Pydantic
-- Automated API Testing using Pytest and FastAPI TestClient
-- API Testing with HTTPX2
-- Interactive Web Applications using Streamlit
-- Model Integration with Backend Services
-- Dependency Management, Version Pinning and Virtual Environments
-- Reproducible Application Development
-- Git Version Control, Commit and Push Workflow
+
+### NLP and Text Classification
 - Natural Language Processing (NLP) for Text Processing and Analysis
 - TF-IDF Vectorization for Text Feature Extraction
+- Stop Words Removal and Text Preprocessing
 - Handling Imbalanced Text Datasets
 - Comparison of Multinomial Naive Bayes, Logistic Regression and Linear SVM
 - Precision, Recall and F1-Score Analysis
 - NLP Model Serialization and Reusable Prediction Systems
 - End-to-End SMS Spam Classification and API Integration
+
+### Intelligent Resume Matching and Semantic Search
 - Resume-to-Job Matching using TF-IDF and Cosine Similarity
+- Sentence Embeddings using `all-MiniLM-L6-v2`
+- Semantic Similarity and Context-Aware Text Matching
 - Resume Ranking and Top-K Candidate Retrieval
+- Hybrid Scoring by Combining TF-IDF and Embedding Similarity
+- Weighted Hybrid Matching and Performance Comparison
 - Manual Relevance Labeling for Ranking Evaluation
 - Precision@3 Evaluation and Macro-Average Performance Analysis
+- Ranking Comparison and Analysis of Changed Results
 - Ranking Error Analysis, including False Positives and False Negatives
 - Matched Keyword Extraction and Similarity Score Interpretation
+- Dataset Limitations and Evaluation of Small Synthetic Datasets
 - Fairness, Bias Awareness and Responsible AI in Automated Resume Screening
 - JSON-Based Dataset Management and Validation
-- FastAPI-Based Resume Matching API Development
+
+### Backend Development and API Integration
+- Machine Learning Model Deployment
+- REST API Development using FastAPI
+- Input and Output Validation using Pydantic
+- API Method Selection and Request Validation
+- Model Caching and Efficient Resource Management
+- Automated API Testing using Pytest and FastAPI TestClient
+- API Testing with HTTPX
+- Interactive Web Applications using Streamlit
+- Model Integration with Backend Services
 - Swagger UI and OpenAPI-Based API Documentation and Testing
+
+### Software Engineering and Development Workflow
+- Dependency Management, Version Pinning and Virtual Environments
 - Independent Project Environment Setup and Dependency Verification
+- Reproducible Application Development
 - Unit Testing and API Integration Testing using Pytest
 - Organizing End-to-End AI/ML Projects with Modular Architecture
-
+- Git Version Control, Commit and Push Workflow
+- Project Documentation and Evaluation Reporting
+- Maintaining Clean Project Structure and Reusable Code
 
 ## Author
 
