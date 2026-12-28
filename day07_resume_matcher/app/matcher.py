@@ -125,10 +125,11 @@ def build_tfidf_vectors(
     corpus = resume_texts + job_texts
 
     vectorizer = TfidfVectorizer(
-        ngram_range=(1, 2),
-        min_df=1,
-        lowercase=False,
-        sublinear_tf=True
+    ngram_range=(1, 2),
+    min_df=1,
+    lowercase=True,
+    stop_words="english",
+    sublinear_tf=True
     )
 
     tfidf_matrix = vectorizer.fit_transform(corpus)
