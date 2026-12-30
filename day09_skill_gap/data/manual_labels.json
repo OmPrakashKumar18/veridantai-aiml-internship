@@ -1,0 +1,186 @@
+{
+  "labeling_method": "Manual review before running skill extraction code",
+  "labels": [
+    {
+      "resume_id": "R001",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "Flask",
+        "REST API",
+        "SQL",
+        "PostgreSQL",
+        "Git",
+        "Docker",
+        "pytest",
+        "Backend Development",
+        "Authentication",
+        "API Integration",
+        "Database Management"
+      ]
+    },
+    {
+      "resume_id": "R002",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "Flask",
+        "Automation",
+        "Data Processing",
+        "Data Extraction",
+        "REST API",
+        "Git",
+        "Software Testing",
+        "Database Integration"
+      ]
+    },
+    {
+      "resume_id": "R003",
+      "skills": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "FastAPI",
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "REST API",
+        "pytest",
+        "Git",
+        "Backend Development",
+        "Authentication",
+        "Database Integration"
+      ]
+    },
+    {
+      "resume_id": "R004",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Statistics",
+        "SQL",
+        "Matplotlib",
+        "Seaborn",
+        "Predictive Analytics",
+        "Exploratory Data Analysis",
+        "Feature Engineering",
+        "Regression",
+        "Classification",
+        "Statistical Modeling",
+        "Data Visualization",
+        "Machine Learning",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "resume_id": "R005",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "Pandas",
+        "NumPy",
+        "Statistics",
+        "Data Cleaning",
+        "Exploratory Data Analysis",
+        "Statistical Analysis",
+        "Data Visualization"
+      ]
+    },
+    {
+      "resume_id": "R006",
+      "skills": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "SciPy",
+        "Statistics",
+        "SQL",
+        "Predictive Analytics",
+        "Classification",
+        "Feature Selection",
+        "Hypothesis Testing",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "resume_id": "R007",
+      "skills": [
+        "Python",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Feature Engineering",
+        "Model Evaluation",
+        "Classification",
+        "Regression",
+        "Model Training",
+        "ML Pipelines",
+        "Docker",
+        "FastAPI",
+        "Model Deployment"
+      ]
+    },
+    {
+      "resume_id": "R008",
+      "skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "MLflow",
+        "FastAPI",
+        "AWS",
+        "CI/CD",
+        "Model Deployment",
+        "Model Monitoring",
+        "ML Pipelines",
+        "Automation",
+        "Machine Learning"
+      ]
+    },
+    {
+      "resume_id": "R009",
+      "skills": [
+        "Python",
+        "Computer Vision",
+        "OpenCV",
+        "PyTorch",
+        "TensorFlow",
+        "Deep Learning",
+        "Image Classification",
+        "Object Detection",
+        "Facial Recognition",
+        "Convolutional Neural Networks",
+        "Model Training",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "resume_id": "R010",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "REST API",
+        "MySQL",
+        "PostgreSQL",
+        "Hibernate",
+        "Docker",
+        "Git",
+        "API Testing",
+        "Authentication",
+        "Backend Development"
+      ]
+    }
+  ]
+}
