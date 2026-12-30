@@ -3,15 +3,20 @@ from typing import Literal
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from app.matcher import rank_resumes
+from app.matcher import rank_resumes, initialize_resources
 
+from contextlib import asynccontextmanager
 
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    initialize_resources()
+    yield
 app = FastAPI(
     title="Smart Resume Matching API",
     description="Resume matching using TF-IDF, Sentence Embeddings and Hybrid Scoring.",
-    version="1.0.0"
+    version="1.0.0",
+    lifespan=lifespan
 )
-
 
 class MatchRequest(BaseModel):
     job_id: str
@@ -44,6 +49,12 @@ def match_resumes(request: MatchRequest):
         )
 
         return result
+
+    except KeyError as error:
+        raise HTTPException(
+            status_code=404,
+            detail=error.args[0]
+    )
 
     except ValueError as error:
         raise HTTPException(

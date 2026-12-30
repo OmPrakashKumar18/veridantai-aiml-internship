@@ -80,7 +80,14 @@ def calculate_tfidf_scores(job_description, resume_texts):
 
 
 # Sentence embedding matching
-def calculate_embedding_scores(job_description, resume_texts):
+@lru_cache(maxsize=1)
+def get_resume_embeddings():
+    resumes, _ = load_datasets()
+
+    resume_texts = [
+        resume["resume_text"] for resume in resumes
+    ]
+
     model = get_embedding_model()
 
     resume_embeddings = model.encode(
@@ -88,6 +95,19 @@ def calculate_embedding_scores(job_description, resume_texts):
         convert_to_numpy=True,
         normalize_embeddings=True
     )
+
+    return resume_embeddings
+
+
+def initialize_resources():
+    """Encode all resumes once during application startup."""
+    get_resume_embeddings()
+
+
+def calculate_embedding_scores(job_description):
+    model = get_embedding_model()
+
+    resume_embeddings = get_resume_embeddings()
 
     job_embedding = model.encode(
         [job_description],
@@ -126,7 +146,7 @@ def rank_resumes(
     )
 
     if selected_job is None:
-        raise ValueError(f"Job ID '{job_id}' not found.")
+        raise KeyError(f"Job ID '{job_id}' not found.")
 
     job_description = selected_job["description"]
 
@@ -147,16 +167,10 @@ def rank_resumes(
         final_scores = tfidf_scores
 
     elif method == "embedding":
-        final_scores = calculate_embedding_scores(
-            job_description,
-            resume_texts
-        )
+        final_scores = calculate_embedding_scores(job_description)
 
     else:
-        embedding_scores = calculate_embedding_scores(
-            job_description,
-            resume_texts
-        )
+        embedding_scores = calculate_embedding_scores(job_description)
 
         final_scores = (
             tfidf_weight * tfidf_scores
