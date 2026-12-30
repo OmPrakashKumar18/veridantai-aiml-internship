@@ -1,0 +1,29 @@
+{
+  "job_descriptions": [
+    {
+      "job_id": "J001",
+      "job_title": "Python Developer",
+      "description": "We are looking for a Python Developer with strong knowledge of Python programming, FastAPI, Django, Flask, REST API development and SQL. The candidate should understand PostgreSQL, database management, backend application development, API integration, authentication, Git, Docker and software testing using pytest. Experience in developing scalable Python applications and automation tools is preferred."
+    },
+    {
+      "job_id": "J002",
+      "job_title": "Data Scientist",
+      "description": "We are seeking a Data Scientist proficient in Python, Pandas, NumPy, Scikit-learn, Statistics and SQL. The role involves exploratory data analysis, data cleaning, feature engineering, statistical modeling, predictive analytics and machine learning. Knowledge of regression, classification, model evaluation, Matplotlib and Seaborn is required. Experience in building analytical solutions and data visualization is desirable."
+    },
+    {
+      "job_id": "J003",
+      "job_title": "Machine Learning Engineer",
+      "description": "We are hiring a Machine Learning Engineer with expertise in Python, Machine Learning, Deep Learning, Scikit-learn, TensorFlow and PyTorch. Responsibilities include developing classification and regression models, feature engineering, model training, model evaluation, hyperparameter tuning and ML pipelines. Knowledge of Docker, FastAPI, MLflow, model deployment and model monitoring is preferred."
+    },
+    {
+      "job_id": "J004",
+      "job_title": "Backend Developer",
+      "description": "We are looking for a Backend Developer experienced in Java, Python, Spring Boot, FastAPI and REST API development. The candidate should have knowledge of Microservices, PostgreSQL, MySQL, Redis, database integration, authentication and server-side programming. Familiarity with Docker, Kubernetes, Git, API testing and scalable backend application architecture is required."
+    },
+    {
+      "job_id": "J005",
+      "job_title": "NLP Engineer",
+      "description": "We are seeking an NLP Engineer with strong Python programming and Natural Language Processing skills. Required knowledge includes NLTK, spaCy, Transformers, BERT, TF-IDF, Text Classification, Sentiment Analysis, Text Mining and Word Embeddings. Responsibilities include text preprocessing, tokenization, named entity recognition, text summarization, semantic search and developing NLP applications using machine learning and deep learning techniques."
+    }
+  ]
+}
