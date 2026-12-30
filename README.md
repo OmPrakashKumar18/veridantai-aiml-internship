@@ -178,6 +178,18 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 **Detailed Documentation:** [Day 8 README](day08_semantic_matcher/README.md)
 
 
+### Day 9 – Skill Extraction & Skill-Gap Analysis
+
+- Developed a skill extraction engine with **89 canonical skills and 61 alternative names**.
+- Extracted skills from 20 synthetic resumes and 5 job descriptions.
+- Implemented skill-gap analysis to identify matched skills, missing skills and skill coverage percentage.
+- Evaluated extraction performance using 10 manually labelled resumes, achieving **100% Precision and Recall** on the evaluation dataset.
+- Developed a FastAPI `POST /skill-gap` endpoint with error handling.
+- Added 7 pytest tests, all successfully passed.
+
+**Project:** [Day 9 – Skill Extraction & Skill-Gap Report](day09_skill_gap/README.md)
+
+
 ## Technologies Used
 
 - Python
@@ -194,6 +206,7 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - Pydantic – Request and Response Validation
 - Pytest – Automated Testing
 - HTTPX2 – API Testing Client
+- FastAPI TestClient – API Endpoint Testing
 - Streamlit – Interactive Prediction Interface
 - Requests – HTTP Communication
 - Natural Language Processing (NLP) – Text Processing
@@ -211,10 +224,14 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - Hybrid Scoring – Weighted Combination of TF-IDF and Embedding Similarity Scores
 - Semantic Similarity – Context-Aware Resume-to-Job Matching
 - CSV – Evaluation Results and Performance Reporting
-
+- Regular Expressions (Regex) – Boundary-Aware and Context-Aware Skill Matching
+- Rule-Based Skill Extraction – Automated Resume and Job Skill Identification
+- Skill Taxonomy & Alias Mapping – Canonical Skills and Alternative Name Recognition
+- Micro-Averaged Evaluation – Extraction Performance Measurement
+- Precision, Recall and F1-Score – Skill Extraction Evaluation
+- Skill-Gap Analysis – Matched Skills, Missing Skills and Skill Coverage Calculation
 
 ## Project Structure
-
 ```text
 veridantai-aiml-internship/
 │
@@ -304,8 +321,8 @@ veridantai-aiml-internship/
 ├── day08_semantic_matcher/
 │   ├── app/
 │   │   ├── __init__.py
-│   │   ├── main.py
-│   │   └── matcher.py
+│   │   ├── main.py              # Updated: Lifespan and HTTP 404 handling
+│   │   └── matcher.py           # Updated: Cached resume embeddings
 │   │
 │   ├── data/
 │   │   ├── resumes.json
@@ -316,7 +333,7 @@ veridantai-aiml-internship/
 │   │   └── evaluate.py
 │   │
 │   ├── tests/
-│   │   └── test_matcher.py
+│   │   └── test_matcher.py      # Updated: 3 POST /match API tests
 │   │
 │   ├── screenshots/
 │   │   ├── day08_pytest_results.png
@@ -326,6 +343,40 @@ veridantai-aiml-internship/
 │   │
 │   ├── evaluation_results.csv
 │   ├── requirements.txt
+│   └── README.md
+│
+├── day09_skill_gap/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── skill_extractor.py
+│   │   ├── extract_dataset.py
+│   │   ├── skill_gap.py
+│   │   └── evaluate_extraction.py
+│   │
+│   ├── data/
+│   │   ├── resumes.json
+│   │   ├── job_descriptions.json
+│   │   ├── skills.json
+│   │   ├── manual_labels.json
+│   │   ├── extracted_skills.json
+│   │   ├── skill_gap_reports.json
+│   │   ├── evaluation_report.json
+│   │   └── evaluation_report_baseline.json
+│   │
+│   ├── tests/
+│   │   └── test_main.py
+│   │
+│   ├── docs/
+│   │   ├── error_analysis.md
+│   │   ├── day09_pytest_results.png
+│   │   ├── day09_swagger_success_1.png
+│   │   ├── day09_swagger_success_2.png
+│   │   ├── day09_swagger_unknown_job.png
+│   │   ├── day09_swagger_unknown_resume.png
+│   │   ├── day09_swagger_no_matching_skills_1.png
+│   │   └── day09_swagger_no_matching_skills_2.png
+│   │
 │   └── README.md
 │
 ├── titanic_model.joblib
@@ -404,6 +455,23 @@ Open the required notebook to explore the implementation.
 - Fairness, Bias Awareness and Responsible AI in Automated Resume Screening
 - JSON-Based Dataset Management and Validation
 
+### Skill Extraction and Skill-Gap Analysis
+- Rule-Based Skill Extraction using Regular Expressions (Regex)
+- Development of a Skill Taxonomy with 89 Canonical Skills and 61 Alternative Names
+- Skill Alias Mapping and Canonical Skill Normalization
+- Case-Insensitive, Boundary-Aware and Context-Aware Skill Matching
+- Handling Ambiguous Programming Languages such as C, C++, C#, R and Go
+- Semantic Skill Variations and Alternative Phrase Recognition
+- Manual Ground Truth Creation and Skill Labeling for Resume Evaluation
+- Automated Skill Extraction from Resumes and Job Descriptions
+- Matched Skills and Missing Skills Identification
+- Skill Coverage Percentage Calculation
+- Generating Skill-Gap Reports for Multiple Resume–Job Combinations
+- Micro-Averaged Precision, Recall and F1-Score Evaluation
+- Extraction Error Analysis, including False Positives and False Negatives
+- Improving Extraction Accuracy through Alias Expansion and Matching Rules
+- Understanding Evaluation Limitations and Small Synthetic Datasets
+
 ### Backend Development and API Integration
 - Machine Learning Model Deployment
 - REST API Development using FastAPI
@@ -415,6 +483,9 @@ Open the required notebook to explore the implementation.
 - Interactive Web Applications using Streamlit
 - Model Integration with Backend Services
 - Swagger UI and OpenAPI-Based API Documentation and Testing
+- Developing POST APIs for Resume Skill-Gap Analysis
+- HTTP Status Code Handling (200, 404 and 422)
+- API Error Handling and Validation for Invalid or Unknown IDs
 
 ### Software Engineering and Development Workflow
 - Dependency Management, Version Pinning and Virtual Environments
@@ -425,6 +496,8 @@ Open the required notebook to explore the implementation.
 - Git Version Control, Commit and Push Workflow
 - Project Documentation and Evaluation Reporting
 - Maintaining Clean Project Structure and Reusable Code
+- Maintaining Evaluation Baselines and Comparing Performance Improvements
+- Creating Technical Documentation, API Screenshots and Test Reports
 
 ## Author
 
