@@ -1,0 +1,473 @@
+{
+    "total_resumes": 20,
+    "total_jobs": 5,
+    "resumes": [
+        {
+            "resume_id": "R001",
+            "skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Authentication",
+                "Backend Development",
+                "Database Management",
+                "API Integration"
+            ],
+            "skill_count": 14
+        },
+        {
+            "resume_id": "R002",
+            "skills": [
+                "Python",
+                "SQL",
+                "Flask",
+                "REST API",
+                "Git",
+                "Software Testing",
+                "Database Integration",
+                "Pandas",
+                "NumPy",
+                "Data Processing",
+                "Data Extraction",
+                "Automation"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R003",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "Django",
+                "Django REST Framework",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "pytest",
+                "Authentication",
+                "Backend Development",
+                "Database Integration"
+            ],
+            "skill_count": 13
+        },
+        {
+            "resume_id": "R004",
+            "skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "skill_count": 17
+        },
+        {
+            "resume_id": "R005",
+            "skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Statistics",
+                "Excel",
+                "Power BI",
+                "Tableau",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Analysis"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R006",
+            "skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "SciPy",
+                "Scikit-learn",
+                "Statistics",
+                "Feature Selection",
+                "Hypothesis Testing",
+                "Predictive Analytics",
+                "Classification",
+                "Model Evaluation"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R007",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Evaluation",
+                "Model Deployment",
+                "ML Pipelines"
+            ],
+            "skill_count": 14
+        },
+        {
+            "resume_id": "R008",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Kubernetes",
+                "Machine Learning",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "AWS",
+                "CI/CD",
+                "Automation"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R009",
+            "skills": [
+                "Python",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Computer Vision",
+                "OpenCV",
+                "Convolutional Neural Networks",
+                "Object Detection",
+                "Image Classification",
+                "Facial Recognition",
+                "Model Training",
+                "Model Evaluation"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R010",
+            "skills": [
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Git",
+                "Docker",
+                "Spring Boot",
+                "Hibernate",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Backend Development"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R011",
+            "skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "REST API",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "pytest",
+                "Authentication",
+                "Backend Development",
+                "API Integration"
+            ],
+            "skill_count": 13
+        },
+        {
+            "resume_id": "R012",
+            "skills": [
+                "Python",
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "Database Integration",
+                "CI/CD"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R013",
+            "skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Preprocessing",
+                "Tokenization"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R014",
+            "skills": [
+                "Python",
+                "Deep Learning",
+                "PyTorch",
+                "Model Evaluation",
+                "Natural Language Processing",
+                "Transformers",
+                "BERT",
+                "Named Entity Recognition",
+                "Text Summarization"
+            ],
+            "skill_count": 9
+        },
+        {
+            "resume_id": "R015",
+            "skills": [
+                "Python",
+                "Classification",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "TF-IDF",
+                "Text Classification",
+                "Text Mining",
+                "Word Embeddings",
+                "Tokenization",
+                "Semantic Search"
+            ],
+            "skill_count": 12
+        },
+        {
+            "resume_id": "R016",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "Django",
+                "PostgreSQL",
+                "MySQL",
+                "Git",
+                "Docker",
+                "Authentication",
+                "API Integration"
+            ],
+            "skill_count": 9
+        },
+        {
+            "resume_id": "R017",
+            "skills": [
+                "Python",
+                "Pandas",
+                "NumPy",
+                "Matplotlib",
+                "Seaborn",
+                "Statistical Analysis",
+                "Regression",
+                "Classification"
+            ],
+            "skill_count": 8
+        },
+        {
+            "resume_id": "R018",
+            "skills": [
+                "Python",
+                "Scikit-learn",
+                "Data Processing",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "TensorFlow",
+                "PyTorch"
+            ],
+            "skill_count": 8
+        },
+        {
+            "resume_id": "R019",
+            "skills": [
+                "Python",
+                "Java",
+                "Redis",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "Authentication"
+            ],
+            "skill_count": 8
+        },
+        {
+            "resume_id": "R020",
+            "skills": [
+                "Python",
+                "NLTK",
+                "spaCy",
+                "Semantic Search"
+            ],
+            "skill_count": 4
+        }
+    ],
+    "jobs": [
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "required_skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "required_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "required_skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "required_skills": [
+                "Python",
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "required_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19
+        }
+    ]
+}

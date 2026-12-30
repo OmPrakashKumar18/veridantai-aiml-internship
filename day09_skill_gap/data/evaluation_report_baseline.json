@@ -1,0 +1,139 @@
+{
+    "evaluation_type": "Micro-average",
+    "evaluated_resumes": 10,
+    "total_manual_labels": 130,
+    "total_predictions": 126,
+    "true_positives": 124,
+    "false_positives": 2,
+    "false_negatives": 6,
+    "precision": 98.41,
+    "recall": 95.38,
+    "f1_score": 96.88,
+    "per_resume_results": [
+        {
+            "resume_id": "R001",
+            "true_positives": 14,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R002",
+            "true_positives": 11,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "precision": 100.0,
+            "recall": 91.67,
+            "f1_score": 95.65,
+            "false_positive_skills": [],
+            "false_negative_skills": [
+                "Database Integration"
+            ]
+        },
+        {
+            "resume_id": "R003",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "precision": 100.0,
+            "recall": 92.31,
+            "f1_score": 96.0,
+            "false_positive_skills": [],
+            "false_negative_skills": [
+                "Backend Development"
+            ]
+        },
+        {
+            "resume_id": "R004",
+            "true_positives": 16,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "precision": 100.0,
+            "recall": 94.12,
+            "f1_score": 96.97,
+            "false_positive_skills": [],
+            "false_negative_skills": [
+                "Model Evaluation"
+            ]
+        },
+        {
+            "resume_id": "R005",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R006",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R007",
+            "true_positives": 14,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R008",
+            "true_positives": 11,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "precision": 100.0,
+            "recall": 91.67,
+            "f1_score": 95.65,
+            "false_positive_skills": [],
+            "false_negative_skills": [
+                "Automation"
+            ]
+        },
+        {
+            "resume_id": "R009",
+            "true_positives": 11,
+            "false_positives": 2,
+            "false_negatives": 1,
+            "precision": 84.62,
+            "recall": 91.67,
+            "f1_score": 88.0,
+            "false_positive_skills": [
+                "Classification",
+                "Machine Learning"
+            ],
+            "false_negative_skills": [
+                "Model Evaluation"
+            ]
+        },
+        {
+            "resume_id": "R010",
+            "true_positives": 11,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "precision": 100.0,
+            "recall": 91.67,
+            "f1_score": 95.65,
+            "false_positive_skills": [],
+            "false_negative_skills": [
+                "Backend Development"
+            ]
+        }
+    ]
+}

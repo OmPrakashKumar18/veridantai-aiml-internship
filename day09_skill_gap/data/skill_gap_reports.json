@@ -1,0 +1,3003 @@
+{
+    "total_reports": 100,
+    "reports": [
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R001",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Authentication",
+                "Database Management",
+                "API Integration"
+            ],
+            "missing_skills": [
+                "Software Testing",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 13,
+            "missing_skill_count": 2,
+            "skill_coverage_percentage": 86.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R002",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Flask",
+                "REST API",
+                "Git",
+                "Software Testing",
+                "Automation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "pytest",
+                "Authentication",
+                "Database Management",
+                "API Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 7,
+            "missing_skill_count": 8,
+            "skill_coverage_percentage": 46.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R003",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Django",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "pytest",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Flask",
+                "Docker",
+                "Software Testing",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 8,
+            "missing_skill_count": 7,
+            "skill_coverage_percentage": 53.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R004",
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 2,
+            "missing_skill_count": 13,
+            "skill_coverage_percentage": 13.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R005",
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 2,
+            "missing_skill_count": 13,
+            "skill_coverage_percentage": 13.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R006",
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 2,
+            "missing_skill_count": 13,
+            "skill_coverage_percentage": 13.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R007",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 3,
+            "missing_skill_count": 12,
+            "skill_coverage_percentage": 20.0
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R008",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Automation"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 4,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 26.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R009",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R010",
+            "matched_skills": [
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "pytest",
+                "Software Testing",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 5,
+            "missing_skill_count": 10,
+            "skill_coverage_percentage": 33.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R011",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "FastAPI",
+                "Django",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Authentication",
+                "API Integration"
+            ],
+            "missing_skills": [
+                "Flask",
+                "Software Testing",
+                "Database Management",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 11,
+            "missing_skill_count": 4,
+            "skill_coverage_percentage": 73.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R012",
+            "matched_skills": [
+                "Python",
+                "REST API",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "Git",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 4,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 26.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R013",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R014",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R015",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R016",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Django",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "Authentication",
+                "API Integration"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Flask",
+                "REST API",
+                "pytest",
+                "Software Testing",
+                "Database Management",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 8,
+            "missing_skill_count": 7,
+            "skill_coverage_percentage": 53.33
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R017",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R018",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R019",
+            "matched_skills": [
+                "Python",
+                "Docker",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "pytest",
+                "Software Testing",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 3,
+            "missing_skill_count": 12,
+            "skill_coverage_percentage": 20.0
+        },
+        {
+            "job_id": "J001",
+            "job_title": "Python Developer",
+            "resume_id": "R020",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "FastAPI",
+                "Django",
+                "Flask",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "pytest",
+                "Software Testing",
+                "Authentication",
+                "Database Management",
+                "API Integration",
+                "Automation"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R001",
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R002",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 4,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 22.22
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R003",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R004",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "Data Cleaning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 17,
+            "missing_skill_count": 1,
+            "skill_coverage_percentage": 94.44
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R005",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Statistics",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Matplotlib",
+                "Seaborn",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 8,
+            "missing_skill_count": 10,
+            "skill_coverage_percentage": 44.44
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R006",
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Predictive Analytics",
+                "Classification",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Regression",
+                "Machine Learning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 9,
+            "missing_skill_count": 9,
+            "skill_coverage_percentage": 50.0
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R007",
+            "matched_skills": [
+                "Python",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Predictive Analytics"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 7,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 38.89
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R008",
+            "matched_skills": [
+                "Python",
+                "Machine Learning"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R009",
+            "matched_skills": [
+                "Python",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R010",
+            "matched_skills": [],
+            "missing_skills": [
+                "Python",
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 0,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 0.0
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R011",
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R012",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R013",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 4,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 22.22
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R014",
+            "matched_skills": [
+                "Python",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R015",
+            "matched_skills": [
+                "Python",
+                "Classification"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R016",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R017",
+            "matched_skills": [
+                "Python",
+                "Pandas",
+                "NumPy",
+                "Matplotlib",
+                "Seaborn",
+                "Regression",
+                "Classification"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Scikit-learn",
+                "Statistics",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 7,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 38.89
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R018",
+            "matched_skills": [
+                "Python",
+                "Scikit-learn",
+                "Regression",
+                "Classification",
+                "Machine Learning"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 5,
+            "missing_skill_count": 13,
+            "skill_coverage_percentage": 27.78
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R019",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J002",
+            "job_title": "Data Scientist",
+            "resume_id": "R020",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Statistics",
+                "Matplotlib",
+                "Seaborn",
+                "Data Cleaning",
+                "Exploratory Data Analysis",
+                "Data Visualization",
+                "Statistical Modeling",
+                "Feature Engineering",
+                "Predictive Analytics",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R001",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 3,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 16.67
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R002",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R003",
+            "matched_skills": [
+                "Python",
+                "FastAPI"
+            ],
+            "missing_skills": [
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R004",
+            "matched_skills": [
+                "Python",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 7,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 38.89
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R005",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R006",
+            "matched_skills": [
+                "Python",
+                "Scikit-learn",
+                "Classification",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Feature Engineering",
+                "Regression",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 4,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 22.22
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R007",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Evaluation",
+                "Model Deployment",
+                "ML Pipelines"
+            ],
+            "missing_skills": [
+                "Model Training",
+                "Model Monitoring",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 14,
+            "missing_skill_count": 4,
+            "skill_coverage_percentage": 77.78
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R008",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Machine Learning",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 8,
+            "missing_skill_count": 10,
+            "skill_coverage_percentage": 44.44
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R009",
+            "matched_skills": [
+                "Python",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 6,
+            "missing_skill_count": 12,
+            "skill_coverage_percentage": 33.33
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R010",
+            "matched_skills": [
+                "Docker"
+            ],
+            "missing_skills": [
+                "Python",
+                "FastAPI",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R011",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 3,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 16.67
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R012",
+            "matched_skills": [
+                "Python",
+                "Docker"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R013",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 4,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 22.22
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R014",
+            "matched_skills": [
+                "Python",
+                "Deep Learning",
+                "PyTorch",
+                "Model Evaluation"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "TensorFlow",
+                "Model Training",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 4,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 22.22
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R015",
+            "matched_skills": [
+                "Python",
+                "Classification"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R016",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker"
+            ],
+            "missing_skills": [
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 3,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 16.67
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R017",
+            "matched_skills": [
+                "Python",
+                "Regression",
+                "Classification"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 3,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 16.67
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R018",
+            "matched_skills": [
+                "Python",
+                "Scikit-learn",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "TensorFlow",
+                "PyTorch"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Feature Engineering",
+                "Deep Learning",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 7,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 38.89
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R019",
+            "matched_skills": [
+                "Python",
+                "Docker"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 2,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 11.11
+        },
+        {
+            "job_id": "J003",
+            "job_title": "Machine Learning Engineer",
+            "resume_id": "R020",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Docker",
+                "Scikit-learn",
+                "Feature Engineering",
+                "Regression",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Model Training",
+                "Model Evaluation",
+                "Model Deployment",
+                "Model Monitoring",
+                "ML Pipelines",
+                "MLflow",
+                "Hyperparameter Tuning"
+            ],
+            "required_skill_count": 18,
+            "matched_skill_count": 1,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 5.56
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R001",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "Git",
+                "Docker",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "Java",
+                "MySQL",
+                "Redis",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 7,
+            "missing_skill_count": 8,
+            "skill_coverage_percentage": 46.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R002",
+            "matched_skills": [
+                "Python",
+                "REST API",
+                "Git",
+                "Database Integration"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 4,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 26.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R003",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Authentication",
+                "Database Integration"
+            ],
+            "missing_skills": [
+                "Java",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 9,
+            "missing_skill_count": 6,
+            "skill_coverage_percentage": 60.0
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R004",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R005",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R006",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R007",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker"
+            ],
+            "missing_skills": [
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 3,
+            "missing_skill_count": 12,
+            "skill_coverage_percentage": 20.0
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R008",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "Docker",
+                "Kubernetes"
+            ],
+            "missing_skills": [
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 4,
+            "missing_skill_count": 11,
+            "skill_coverage_percentage": 26.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R009",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R010",
+            "matched_skills": [
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Git",
+                "Docker",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "Python",
+                "FastAPI",
+                "Redis",
+                "Kubernetes",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 10,
+            "missing_skill_count": 5,
+            "skill_coverage_percentage": 66.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R011",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "Java",
+                "MySQL",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 8,
+            "missing_skill_count": 7,
+            "skill_coverage_percentage": 53.33
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R012",
+            "matched_skills": [
+                "Python",
+                "Java",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "Database Integration"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "Git",
+                "API Testing",
+                "Authentication"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 11,
+            "missing_skill_count": 4,
+            "skill_coverage_percentage": 73.33
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R013",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R014",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R015",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R016",
+            "matched_skills": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "MySQL",
+                "Git",
+                "Docker",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "Java",
+                "REST API",
+                "Redis",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 7,
+            "missing_skill_count": 8,
+            "skill_coverage_percentage": 46.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R017",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R018",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R019",
+            "matched_skills": [
+                "Python",
+                "Java",
+                "Redis",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "Authentication"
+            ],
+            "missing_skills": [
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Git",
+                "API Testing",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 8,
+            "missing_skill_count": 7,
+            "skill_coverage_percentage": 53.33
+        },
+        {
+            "job_id": "J004",
+            "job_title": "Backend Developer",
+            "resume_id": "R020",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Java",
+                "FastAPI",
+                "REST API",
+                "PostgreSQL",
+                "MySQL",
+                "Redis",
+                "Git",
+                "Docker",
+                "Kubernetes",
+                "Spring Boot",
+                "Microservices",
+                "API Testing",
+                "Authentication",
+                "Database Integration"
+            ],
+            "required_skill_count": 15,
+            "matched_skill_count": 1,
+            "missing_skill_count": 14,
+            "skill_coverage_percentage": 6.67
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R001",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R002",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R003",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R004",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning"
+            ],
+            "missing_skills": [
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 3,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 15.79
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R005",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R006",
+            "matched_skills": [
+                "Python",
+                "Classification"
+            ],
+            "missing_skills": [
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 2,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 10.53
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R007",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning"
+            ],
+            "missing_skills": [
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 4,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 21.05
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R008",
+            "matched_skills": [
+                "Python",
+                "Machine Learning"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 2,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 10.53
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R009",
+            "matched_skills": [
+                "Python",
+                "Deep Learning"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 2,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 10.53
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R010",
+            "matched_skills": [],
+            "missing_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 0,
+            "missing_skill_count": 19,
+            "skill_coverage_percentage": 0.0
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R011",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R012",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R013",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Preprocessing",
+                "Tokenization"
+            ],
+            "missing_skills": [
+                "Deep Learning",
+                "Transformers",
+                "BERT",
+                "Text Mining",
+                "Word Embeddings",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 11,
+            "missing_skill_count": 8,
+            "skill_coverage_percentage": 57.89
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R014",
+            "matched_skills": [
+                "Python",
+                "Deep Learning",
+                "Natural Language Processing",
+                "Transformers",
+                "BERT",
+                "Named Entity Recognition",
+                "Text Summarization"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "NLTK",
+                "spaCy",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 7,
+            "missing_skill_count": 12,
+            "skill_coverage_percentage": 36.84
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R015",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "TF-IDF",
+                "Text Classification",
+                "Text Mining",
+                "Word Embeddings",
+                "Tokenization",
+                "Semantic Search"
+            ],
+            "missing_skills": [
+                "Machine Learning",
+                "Deep Learning",
+                "BERT",
+                "Sentiment Analysis",
+                "Text Preprocessing",
+                "Named Entity Recognition",
+                "Text Summarization"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 12,
+            "missing_skill_count": 7,
+            "skill_coverage_percentage": 63.16
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R016",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R017",
+            "matched_skills": [
+                "Python",
+                "Classification"
+            ],
+            "missing_skills": [
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 2,
+            "missing_skill_count": 17,
+            "skill_coverage_percentage": 10.53
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R018",
+            "matched_skills": [
+                "Python",
+                "Classification",
+                "Machine Learning"
+            ],
+            "missing_skills": [
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 3,
+            "missing_skill_count": 16,
+            "skill_coverage_percentage": 15.79
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R019",
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "NLTK",
+                "spaCy",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization",
+                "Semantic Search"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 1,
+            "missing_skill_count": 18,
+            "skill_coverage_percentage": 5.26
+        },
+        {
+            "job_id": "J005",
+            "job_title": "NLP Engineer",
+            "resume_id": "R020",
+            "matched_skills": [
+                "Python",
+                "NLTK",
+                "spaCy",
+                "Semantic Search"
+            ],
+            "missing_skills": [
+                "Classification",
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "Transformers",
+                "BERT",
+                "TF-IDF",
+                "Text Classification",
+                "Sentiment Analysis",
+                "Text Mining",
+                "Word Embeddings",
+                "Text Preprocessing",
+                "Tokenization",
+                "Named Entity Recognition",
+                "Text Summarization"
+            ],
+            "required_skill_count": 19,
+            "matched_skill_count": 4,
+            "missing_skill_count": 15,
+            "skill_coverage_percentage": 21.05
+        }
+    ]
+}

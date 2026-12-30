@@ -1,0 +1,124 @@
+{
+    "evaluation_type": "Micro-average",
+    "evaluated_resumes": 10,
+    "total_manual_labels": 130,
+    "total_predictions": 130,
+    "true_positives": 130,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1_score": 100.0,
+    "per_resume_results": [
+        {
+            "resume_id": "R001",
+            "true_positives": 14,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R002",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R003",
+            "true_positives": 13,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R004",
+            "true_positives": 17,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R005",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R006",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R007",
+            "true_positives": 14,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R008",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R009",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        },
+        {
+            "resume_id": "R010",
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1_score": 100.0,
+            "false_positive_skills": [],
+            "false_negative_skills": []
+        }
+    ]
+}
