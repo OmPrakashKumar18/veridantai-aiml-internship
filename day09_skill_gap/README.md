@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-A rule-based skill extraction and skill-gap analysis system that identifies the skills available in resumes and compares them with the required skills in job descriptions.
+A rule-based skill extraction and skill-gap analysis system that identifies skills from resumes and compares them with job descriptions.
 
-The system supports human reviewers by highlighting matched skills, missing skills and skill coverage percentage. It does not make automated hiring or rejection decisions.
+The system highlights matched skills, missing skills and skill coverage percentage to assist human reviewers. It does not make automated hiring or rejection decisions.
 
 ## Dataset
 
@@ -12,12 +12,12 @@ The system supports human reviewers by highlighting matched skills, missing skil
 - 5 synthetic job descriptions.
 - 89 canonical skills.
 - 61 alternative skill names (aliases).
-- 10 manually labelled resumes containing 130 skill annotations.
+- 10 manually labelled resumes.
 
 ## Key Features
 
 - Skill extraction using a custom skill taxonomy.
-- Alternative name and alias recognition.
+- Alias and alternative skill recognition.
 - Case-insensitive and boundary-aware matching.
 - Special handling for C, C++, C#, R and Go.
 - Matched and missing skill identification.
@@ -29,38 +29,13 @@ The system supports human reviewers by highlighting matched skills, missing skil
 
 ```text
 day09_skill_gap/
-│
 ├── app/
-│   ├── __init__.py
-│   ├── main.py
-│   ├── skill_extractor.py
-│   ├── extract_dataset.py
-│   ├── skill_gap.py
-│   └── evaluate_extraction.py
-│
 ├── data/
-│   ├── resumes.json
-│   ├── job_descriptions.json
-│   ├── skills.json
-│   ├── manual_labels.json
-│   ├── extracted_skills.json
-│   ├── skill_gap_reports.json
-│   ├── evaluation_report.json
-│   └── evaluation_report_baseline.json
-│
 ├── tests/
-│   └── test_main.py
-│
+│   ├── test_main.py
+│   └── test_unseen_resumes.py
 ├── docs/
-│   ├── error_analysis.md
-│   ├── day09_swagger_success_1.png
-│   ├── day09_swagger_success_2.png
-│   ├── day09_swagger_unknown_job.png
-│   ├── day09_swagger_unknown_resume.png
-│   ├── day09_swagger_no_matching_skills_1.png
-│   ├── day09_swagger_no_matching_skills_2.png
-│   └── day09_pytest_results.png
-│
+├── requirements.txt
 └── README.md
 ```
 
@@ -68,12 +43,12 @@ day09_skill_gap/
 
 For each resume-job combination, the system calculates:
 
-- Matched Skills
-- Missing Skills
-- Required Skill Count
-- Matched Skill Count
-- Missing Skill Count
-- Skill Coverage Percentage
+- Matched skills
+- Missing skills
+- Required skill count
+- Matched skill count
+- Missing skill count
+- Skill coverage percentage
 
 A total of 100 skill-gap reports are generated from 20 resumes and 5 job descriptions.
 
@@ -85,18 +60,41 @@ Skill coverage represents the percentage of required job skills found in a resum
 
 The extraction engine was evaluated against manually reviewed labels from 10 synthetic resumes.
 
-| Metric | Initial Evaluation | Revised Evaluation |
-|---|---:|---:|
-| True Positives | 124 | 130 |
-| False Positives | 2 | 0 |
-| False Negatives | 6 | 0 |
-| Precision | 98.41% | 100.00% |
-| Recall | 95.38% | 100.00% |
-| F1-Score | 96.88% | 100.00% |
+### Historical Baseline
+
+The initial evaluation, before subsequent refinement and restoration of the R007 ground-truth label, recorded:
+
+| Metric | Result |
+|---|---:|
+| Precision | 98.41% |
+| Recall | 95.38% |
+| F1-Score | 96.88% |
+
+### Corrected Evaluation
+
+After restoring the R007 `Model Training` ground-truth label, the evaluation was recalculated against 131 manual labels.
+
+| Metric | Result |
+|---|---:|
+| Total Manual Labels | 131 |
+| True Positives | 130 |
+| False Positives | 0 |
+| False Negatives | 1 |
+| Precision | 100.00% |
+| Recall | 99.24% |
+| F1-Score | 99.62% |
 
 **Evaluation Method:** Micro-averaged Precision, Recall and F1-Score.
 
-**Evaluation Limitation:** The extraction rules were refined using the same 10 manually labelled resumes used for evaluation. Therefore, the revised 100% scores represent performance on this evaluated synthetic dataset, not independent real-world generalization performance.
+**Evaluation Limitation:** Extraction rules were refined using the same 10 manually labelled resumes. Therefore, these results do not represent independent real-world generalization performance.
+
+## Unseen Resume Validation
+
+The extractor was additionally tested on five resumes (R011–R015), which were not part of the original 10-resume evaluation set.
+
+Validation covered backend development, Java technologies, NLP, deep learning, transformer models and semantic search.
+
+These tests provide additional qualitative validation of extraction on unseen resume text.
 
 ## API Documentation
 
@@ -115,8 +113,6 @@ Generates a skill-gap report for a specified resume and job description.
 
 **Successful Response:** HTTP 200 OK
 
-The example below shows the result for J001 and R001.
-
 ```json
 {
   "job_id": "J001",
@@ -129,7 +125,7 @@ The example below shows the result for J001 and R001.
 }
 ```
 
-The complete response also contains the matched and missing skill lists.
+The complete response also contains matched and missing skill lists.
 
 ### Error Handling
 
@@ -141,19 +137,17 @@ The complete response also contains the matched and missing skill lists.
 
 ### Swagger UI
 
-```text
-http://127.0.0.1:8000/docs
-```
+`http://127.0.0.1:8000/docs`
 
 ## Installation and Execution
 
 Install dependencies:
 
 ```bash
-pip install fastapi uvicorn pytest
+pip install -r requirements.txt
 ```
 
-Run the commands from the `day09_skill_gap` directory.
+Run commands from the `day09_skill_gap` directory.
 
 Generate extracted skills:
 
@@ -187,19 +181,18 @@ python -m pytest -v
 
 ## Test Results
 
-Seven API-level pytest tests passed successfully.
+**18 pytest tests passed successfully.**
 
-```text
-7 passed in 1.09s
-```
+Test coverage includes:
 
-Tests cover successful requests, unknown IDs, resumes with no matching skills and invalid request data.
+- API success and error handling.
+- C, C++, C#, R and Go skill detection.
+- False-positive prevention.
+- Skill extraction validation on five additional resumes (R011–R015).
 
 ## Error Analysis
 
-Three major extraction issues and their solutions are documented in:
-
-`docs/error_analysis.md`
+Extraction issues and their corresponding improvements are documented in `docs/error_analysis.md`.
 
 ## Screenshots
 
