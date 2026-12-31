@@ -124,6 +124,7 @@
         "Model Evaluation",
         "Classification",
         "Regression",
+        "Model Training",
         "ML Pipelines",
         "Docker",
         "FastAPI",
