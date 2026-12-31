@@ -105,3 +105,47 @@ def test_empty_job_id(client):
     )
 
     assert response.status_code == 422
+
+def test_c_language_detection():
+    from app.skill_extractor import extract_skills
+
+    assert "C" in extract_skills("Programming language: C")
+
+
+def test_cpp_language_detection():
+    from app.skill_extractor import extract_skills
+
+    assert "C++" in extract_skills("Experienced in C++ programming")
+
+
+def test_csharp_language_detection():
+    from app.skill_extractor import extract_skills
+
+    assert "C#" in extract_skills("Experienced in C# development")
+
+
+def test_r_language_detection():
+    from app.skill_extractor import extract_skills
+
+    assert "R" in extract_skills("Programming languages: Python and R")
+
+
+def test_go_language_detection():
+    from app.skill_extractor import extract_skills
+
+    assert "Go" in extract_skills("Proficient in Go programming")
+    
+def test_language_detection_avoids_false_positives():
+    from app.skill_extractor import extract_skills
+
+    text = (
+        "I can go to the office. "
+        "I received grade C. "
+        "The letter R appears in this sentence."
+    )
+
+    detected = extract_skills(text)
+
+    assert "Go" not in detected
+    assert "C" not in detected
+    assert "R" not in detected
