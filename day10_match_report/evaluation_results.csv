@@ -1,0 +1,3 @@
+job_id,hybrid_precision_at_3,skill_coverage_precision_at_3,combined_precision_at_3,selected_weight
+J004,1.0,1.0,1.0,0.5
+J005,1.0,1.0,1.0,0.5
