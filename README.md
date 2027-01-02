@@ -190,6 +190,30 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 **Project:** [Day 9 – Skill Extraction & Skill-Gap Report](day09_skill_gap/README.md)
 
 
+### Day 10 – Explainable Resume Match Report
+
+**Objective:** Developed an explainable resume matching system that combines semantic similarity and skill coverage to generate transparent, ranked candidate reports.
+
+**Key Implementations:**
+- Implemented a combined scoring approach using Hybrid Similarity and Skill Coverage scores.
+- Evaluated different scoring weights (0.3, 0.5, and 0.7) and selected 0.5 using a predefined tie-breaking strategy.
+- Developed a FastAPI endpoint (`POST /match-report`) to generate explainable resume match reports.
+- Built an interactive Streamlit dashboard to view ranked candidates, matched skills, missing skills, and score breakdowns.
+- Added input validation and error handling for invalid requests and unknown job IDs.
+- Implemented automated API tests.
+
+**Evaluation Results:**
+- Training evaluation: All three weight configurations achieved a mean Precision@3 of 100%.
+- Test evaluation: The combined method achieved 100% Precision@3 for both J004 and J005.
+- The combined approach matched the performance of both individual baselines on the test jobs.
+
+**Testing:** 6 automated tests passed successfully.
+
+**Technologies:** Python, Sentence Transformers, Scikit-learn, FastAPI, Streamlit, Pandas, Pytest.
+
+**Detailed Documentation:** [Day 10 – Explainable Resume Match Report](day10_match_report/README.md)
+
+
 ## Technologies Used
 
 - Python
@@ -207,7 +231,7 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - Pytest – Automated Testing
 - HTTPX2 – API Testing Client
 - FastAPI TestClient – API Endpoint Testing
-- Streamlit – Interactive Prediction Interface
+- Streamlit – Interactive Prediction and Resume Matching Dashboard
 - Requests – HTTP Communication
 - Natural Language Processing (NLP) – Text Processing
 - TF-IDF Vectorization – Text Feature Extraction
@@ -230,8 +254,13 @@ Developed an end-to-end SMS Spam Classification system using Natural Language Pr
 - Micro-Averaged Evaluation – Extraction Performance Measurement
 - Precision, Recall and F1-Score – Skill Extraction Evaluation
 - Skill-Gap Analysis – Matched Skills, Missing Skills and Skill Coverage Calculation
+- Combined Scoring – Weighted Combination of Hybrid Similarity and Skill Coverage Scores
+- Explainable AI (XAI) – Transparent Resume Matching and Score Interpretation
+- Precision@K – Top-K Resume Ranking Evaluation
+- Matplotlib/Pandas CSV Reporting – Evaluation Result Analysis
 
 ## Project Structure
+
 ```text
 veridantai-aiml-internship/
 │
@@ -283,17 +312,14 @@ veridantai-aiml-internship/
 │   │   ├── main.py
 │   │   ├── matcher.py
 │   │   └── schemas.py
-│   │
 │   ├── data/
 │   │   ├── resumes.json
 │   │   ├── job_descriptions.json
 │   │   └── relevance_labels.json
-│   │
 │   ├── tests/
 │   │   ├── __init__.py
 │   │   ├── test_api.py
 │   │   └── test_matcher.py
-│   │
 │   ├── screenshots/
 │   │   ├── day07_pytest_results.png
 │   │   ├── swagger_python_developer_1.png
@@ -311,7 +337,6 @@ veridantai-aiml-internship/
 │   │   ├── swagger_nlp_engineer_1.png
 │   │   ├── swagger_nlp_engineer_2.png
 │   │   └── swagger_nlp_engineer_3.png
-│   │
 │   ├── scripts/
 │   │   └── evaluate.py
 │   ├── requirements.txt
@@ -321,26 +346,21 @@ veridantai-aiml-internship/
 ├── day08_semantic_matcher/
 │   ├── app/
 │   │   ├── __init__.py
-│   │   ├── main.py              # Updated: Lifespan and HTTP 404 handling
-│   │   └── matcher.py           # Updated: Cached resume embeddings
-│   │
+│   │   ├── main.py
+│   │   └── matcher.py
 │   ├── data/
 │   │   ├── resumes.json
 │   │   ├── job_descriptions.json
 │   │   └── relevance_labels.json
-│   │
 │   ├── scripts/
 │   │   └── evaluate.py
-│   │
 │   ├── tests/
-│   │   └── test_matcher.py      # Updated: 3 POST /match API tests
-│   │
+│   │   └── test_matcher.py
 │   ├── screenshots/
 │   │   ├── day08_pytest_results.png
 │   │   ├── day08_swagger_response_1.png
 │   │   ├── day08_swagger_response_2.png
 │   │   └── day08_swagger_response_3.png
-│   │
 │   ├── evaluation_results.csv
 │   ├── requirements.txt
 │   └── README.md
@@ -353,7 +373,6 @@ veridantai-aiml-internship/
 │   │   ├── extract_dataset.py
 │   │   ├── skill_gap.py
 │   │   └── evaluate_extraction.py
-│   │
 │   ├── data/
 │   │   ├── resumes.json
 │   │   ├── job_descriptions.json
@@ -363,10 +382,8 @@ veridantai-aiml-internship/
 │   │   ├── skill_gap_reports.json
 │   │   ├── evaluation_report.json
 │   │   └── evaluation_report_baseline.json
-│   │
 │   ├── tests/
 │   │   └── test_main.py
-│   │
 │   ├── docs/
 │   │   ├── error_analysis.md
 │   │   ├── day09_pytest_results.png
@@ -376,7 +393,30 @@ veridantai-aiml-internship/
 │   │   ├── day09_swagger_unknown_resume.png
 │   │   ├── day09_swagger_no_matching_skills_1.png
 │   │   └── day09_swagger_no_matching_skills_2.png
-│   │
+│   └── README.md
+│
+├── day10_match_report/
+│   ├── app/
+│   │   ├── combined_matcher.py
+│   │   ├── main.py
+│   │   └── streamlit_app.py
+│   ├── scripts/
+│   │   └── evaluate.py
+│   ├── tests/
+│   │   └── test_api.py
+│   ├── docs/
+│   │   ├── day10_pytest_results.png
+│   │   ├── day10_streamlit_dashboard.png
+│   │   ├── day10_streamlit_detailed_report.png
+│   │   ├── day10_streamlit_match_reports.png
+│   │   ├── day10_swagger_invalid_top_k.png
+│   │   ├── day10_swagger_success_1.png
+│   │   ├── day10_swagger_success_2.png
+│   │   ├── day10_swagger_success_3.png
+│   │   ├── day10_swagger_success_4.png
+│   │   ├── day10_swagger_success_5.png
+│   │   └── day10_swagger_unknown_job.png
+│   ├── evaluation_results.csv
 │   └── README.md
 │
 ├── titanic_model.joblib
@@ -472,6 +512,20 @@ Open the required notebook to explore the implementation.
 - Improving Extraction Accuracy through Alias Expansion and Matching Rules
 - Understanding Evaluation Limitations and Small Synthetic Datasets
 
+### Explainable Resume Matching and Evaluation
+- Combining Hybrid Similarity and Skill Coverage Scores
+- Weighted Combined Scoring for Resume Ranking
+- Normalizing and Interpreting Different Matching Score Components
+- Comparing Combined Matching Performance with Individual Baselines
+- Weight Selection using Training Evaluation and a Predefined Tie-Breaking Strategy
+- Train-Test Separation for Ranking Evaluation
+- Precision@K-Based Evaluation of Combined Resume Matching
+- Explainable AI (XAI) for Transparent Candidate Ranking
+- Generating Human-Readable Resume Match Reports
+- Interpreting Matched Skills, Missing Skills and Score Breakdowns
+- Understanding the Role of Explainability in AI-Assisted Recruitment
+- Analyzing Evaluation Results Without Assuming Performance Improvements
+
 ### Backend Development and API Integration
 - Machine Learning Model Deployment
 - REST API Development using FastAPI
@@ -483,9 +537,10 @@ Open the required notebook to explore the implementation.
 - Interactive Web Applications using Streamlit
 - Model Integration with Backend Services
 - Swagger UI and OpenAPI-Based API Documentation and Testing
-- Developing POST APIs for Resume Skill-Gap Analysis
+- Developing POST APIs for Resume Skill-Gap Analysis and Explainable Match Reports
 - HTTP Status Code Handling (200, 404 and 422)
 - API Error Handling and Validation for Invalid or Unknown IDs
+- Building Interactive Candidate Ranking and Match Report Dashboards
 
 ### Software Engineering and Development Workflow
 - Dependency Management, Version Pinning and Virtual Environments
@@ -498,6 +553,8 @@ Open the required notebook to explore the implementation.
 - Maintaining Clean Project Structure and Reusable Code
 - Maintaining Evaluation Baselines and Comparing Performance Improvements
 - Creating Technical Documentation, API Screenshots and Test Reports
+- Building End-to-End Explainable AI Applications with Modular Components
+- Integrating Machine Learning, Backend APIs and Interactive Frontend Dashboards
 
 ## Author
 
